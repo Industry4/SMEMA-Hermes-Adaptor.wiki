@@ -5,14 +5,20 @@
 Product details can be found at [the-hermes-standard-smema-adaptor.info](https://www.the-hermes-standard-smema-adaptor.info/)
 ## Quick Start
 Out of the box, the main setup procedure will be
+* Connecting to the Adaptor via Ethernet or USB
 * Set a Username and Password for the MultiPlug administration account
 * Sideload the MultiPlug software license  
 * Sideload the MultiPlug.Ext.Hermes software license
-* Set the IP Address of the Upstream and Downstream Hermes Equipment
-* Optionally set the Adaptor's IP Address to be static or dynamic
+* Set the IP Address of the Upstream and Downstream Hermes Equipment 
+* Optionally set the Adaptor's IP Address to be static or dynamic (Default is 192.168.86.1)
 * Optionally set the WiFi Country
 
-While setup is simple, we encourage you to familiar yourself with maintenance tasks such as flashing a new system image. 
+While setup is simple, we encourage you to familiar yourself with maintenance tasks such as:
+* Flashing a new system software image to the USB drive.
+* Backing up and Restoring Recipes
+* Connecting to the Adaptor via USB, when a network connection is not available
+* Reading and Downloading log files
+* Using a MultiPlug Discovery application (Windows or Android) to remotely monitor the Adaptor
 
 ## Recipes
 Recipes are the configurations for the individual MultiPlug Extensions which builds up the software solution of the Adaptor. They can be downloaded from a MultiPlug instance to keep as a backup or a golden recipe for other installations. Recipes can then be sideloaded (restored) using the same process. The Extension Multiplug.Ext.Recipe.File provides this functionality. Quick start Recipes are available to download below.
