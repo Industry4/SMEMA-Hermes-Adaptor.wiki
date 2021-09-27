@@ -30,3 +30,7 @@ Out-the-box and included on the [operating system software image](Operating-Syst
 Recipes are the configurations for the individual MultiPlug Extensions which builds up the software solution of the Adaptor. They can be downloaded from a MultiPlug instance to keep as a backup or a golden recipe for other installations. Recipes can then be sideloaded (restored) using the same process. The Extension Multiplug.Ext.Recipe.File provides this functionality. Quick start Recipes are available to download below.
 
 * [Quick start Recipes](MultiPlug-Recipes)
+
+## Downloads
+
+* [Operating System Image](Operating-System-Image)
