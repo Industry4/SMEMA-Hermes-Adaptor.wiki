@@ -36,7 +36,7 @@ Recipes are the configurations for the individual MultiPlug Extensions which bui
 * [SMEMA Hermes Adaptor Operating System Image](Operating-System-Image)
 
 ### Extensions
-You can also sideload the following Extensions
+You can also download here and sideload the following Extensions
 
 * [MultiPlug.Ext.Hermes](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes/)
 * [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/)
