@@ -14,7 +14,7 @@ Out-the-box, the main setup procedure will be
 * Optionally set the WiFi Country
 
 While setup is simple, we encourage you to familiar yourself with maintenance tasks such as:
-* Flashing a new system software image to the USB drive.
+* Flashing a new [operating system image](Operating-System-Image) to the USB drive.
 * Backing up and Restoring Recipes
 * Updating MultiPlug, or any Extension at Runtime using either a Internet connection, or sideloading a update file
 * Connecting to the Adaptor via USB, when a network connection is not available
