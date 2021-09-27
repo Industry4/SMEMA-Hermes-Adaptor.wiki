@@ -1,3 +1,5 @@
+Out-the-box and included on the operating system software image will be a set of MultiPlug Extensions with some default recipes. You can always install other Extensions to increase functionality of your MultiPlug installation on the Adaptor.
+
 ### MultiPlug.Ext.Hermes
 * Creation of Lanes, by default Quentin has 1, Austin has 2. 
 * All Hermes Standard Configurations
