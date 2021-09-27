@@ -48,4 +48,10 @@ Optional discovery App:
 * [For Microsoft Windows](https://windows.multiplug.app/bin/DesktopSetup.exe)
 * [For Android](https://play.google.com/store/apps/details?id=uk.britishsystems.multiplug)
 
+MultiPlug Edge Computing Platform:
+
+If you want to create your own image, or install MultiPlug on a different computer:
+
+* [For Microsoft Windows](https://github.com/British-Systems/MultiPlug/releases/latest/download/MultiPlug-2.2-install.exe)
+* [For Linux](https://apt.multiplug.app/)
 
