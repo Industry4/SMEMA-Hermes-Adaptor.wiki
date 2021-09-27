@@ -21,7 +21,7 @@ While setup is simple, we encourage you to familiar yourself with maintenance ta
 * Reading and Downloading log files
 * Using a MultiPlug Discovery application (Windows or Android) to remotely monitor the Adaptor
 
-## MultiPlug Extension
+## MultiPlug Extensions
 Out-the-box and included on the system software image will be the following MultiPlug Extensions. You can always install other Extensions to increase functionality of your MultiPlug installation on the Adaptor.
 
 ### MultiPlug.Ext.Hermes
