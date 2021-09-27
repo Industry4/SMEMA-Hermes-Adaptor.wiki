@@ -22,23 +22,9 @@ While setup is simple, we encourage you to familiar yourself with maintenance ta
 * Using a MultiPlug Discovery application (Windows or Android) to remotely monitor the Adaptor
 
 ## MultiPlug Extensions
-Out-the-box and included on the system software image will be the following MultiPlug Extensions. You can always install other Extensions to increase functionality of your MultiPlug installation on the Adaptor.
+Out-the-box and included on the [operating system software image](Operating-System-Image) will be a set of MultiPlug Extensions with some default recipes. You can always install other Extensions to increase functionality of your MultiPlug installation on the Adaptor.
 
-### MultiPlug.Ext.Hermes
-* Creation of Lanes, by default Quentin has 1, Austin has 2. 
-* All Hermes Standard Configurations
-* Monitoring App for production line operators 
-### MultiPlug.Ext.Network.Sockets
-* Network Socket Endpoints and Clients
-* Sets the IP Address of Up and Downline hermes equipment of both lanes if applicable  
-### MultiPlug.Ext.RasPi.GPIO
-* Access to the hardware I/O of the Adaptor. In most situations this will not need to be changed. For solution engineers only. 
-### MultiPlug.Ext.RasPi.Config
-* Setting of network host names
-* Setting of the Adaptor IP Address
-* Displays the resources of the Adaptor
-### MultiPlug.Ext.Ports
-* Read and Write to the Adaptor's serial port. Useful for Conveyor integration and Barcode scanning. 
+* [Which Extensions and what they do](MultiPlug-Extensions)
 
 ## Recipes
 Recipes are the configurations for the individual MultiPlug Extensions which builds up the software solution of the Adaptor. They can be downloaded from a MultiPlug instance to keep as a backup or a golden recipe for other installations. Recipes can then be sideloaded (restored) using the same process. The Extension Multiplug.Ext.Recipe.File provides this functionality. Quick start Recipes are available to download below.
