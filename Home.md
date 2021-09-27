@@ -24,7 +24,7 @@ While setup is simple, we encourage you to familiar yourself with maintenance ta
 ## MultiPlug Extensions
 Out-the-box and included on the [operating system software image](Operating-System-Image) will be a set of MultiPlug Extensions with some default recipes. You can always install other Extensions to increase functionality of your MultiPlug installation on the Adaptor.
 
-* [Which Extensions and what they do](MultiPlug-Extensions)
+* [What MultiPlug Extensions and what they do](MultiPlug-Extensions)
 
 ## Recipes
 Recipes are the configurations for the individual MultiPlug Extensions which builds up the software solution of the Adaptor. They can be downloaded from a MultiPlug instance to keep as a backup or a golden recipe for other installations. Recipes can then be sideloaded (restored) using the same process. The Extension Multiplug.Ext.Recipe.File provides this functionality. Quick start Recipes are available to download below.
