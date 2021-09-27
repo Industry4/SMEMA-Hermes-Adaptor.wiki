@@ -1,6 +1,6 @@
 ## SMEMA Hermes Adaptor
 * Quentin - SMT Single Lane
-* Austin - Dual Single Lane
+* Austin - SMT Dual Single Lane
 
 Product details can be found at [the-hermes-standard-smema-adaptor.info](https://www.the-hermes-standard-smema-adaptor.info/)
 ## Quick Start
