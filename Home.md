@@ -32,9 +32,10 @@ Recipes are the configurations for the individual MultiPlug Extensions which bui
 * [Quick start Recipes](MultiPlug-Recipes)
 
 ## Downloads
-
+### Operating System
 * [SMEMA Hermes Adaptor Operating System Image](Operating-System-Image)
 
+### Extensions
 You can also sideload the following Extensions
 
 * [MultiPlug.Ext.Hermes](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes/)
@@ -43,12 +44,13 @@ You can also sideload the following Extensions
 * [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.Sockets/)
 * [MultiPlug.Ext.Ports](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Ports/)
 
-Optional discovery App:
+### Productivity Apps
+MultiPlug Network discovery Apps:
 
 * [For Microsoft Windows](https://windows.multiplug.app/bin/DesktopSetup.exe)
 * [For Android](https://play.google.com/store/apps/details?id=uk.britishsystems.multiplug)
 
-MultiPlug Edge Computing Platform:
+### MultiPlug Edge Computing Platform
 
 If you want to create your own image, or install MultiPlug on a different computer:
 
