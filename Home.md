@@ -34,5 +34,18 @@ Recipes are the configurations for the individual MultiPlug Extensions which bui
 ## Downloads
 
 * [SMEMA Hermes Adaptor Operating System Image](Operating-System-Image)
+
+You can also sideload the following Extensions
+
 * [MultiPlug.Ext.Hermes](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes/)
 * [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/)
+* [MultiPlug.Ext.Network.Sockets](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.Sockets/)
+* [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.Sockets/)
+* [MultiPlug.Ext.Ports](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Ports/)
+
+Optional discovery App:
+
+* [For Microsoft Windows](https://windows.multiplug.app/bin/DesktopSetup.exe)
+* [For Android](https://play.google.com/store/apps/details?id=uk.britishsystems.multiplug)
+
+
