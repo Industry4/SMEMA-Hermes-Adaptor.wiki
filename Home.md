@@ -32,7 +32,7 @@ Out-the-box and included on the system software image will be the following Mult
 * Network Socket Endpoints and Clients
 * Sets the IP Address of Up and Downline hermes equipment of both lanes if applicable  
 ### MultiPlug.Ext.RasPi.GPIO
-* Access to the hardware I/O of the Adaptor. In must situations is will not need to be changed. For solution engineers only. 
+* Access to the hardware I/O of the Adaptor. In most situations this will not need to be changed. For solution engineers only. 
 ### MultiPlug.Ext.RasPi.Config
 * Setting of network host names
 * Setting of the Adaptor IP Address
