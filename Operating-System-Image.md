@@ -5,3 +5,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 To write the image to a USB stick or SD Card you will need to use the Imager:
 
 * [imager_latest.exe](https://downloads.raspberrypi.org/imager/imager_latest.exe)
+
+| Item       | Version         |
+| -----------| --------------- |
+| MultiPlug  | 2.2.76          |
