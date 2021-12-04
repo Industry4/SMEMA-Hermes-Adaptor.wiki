@@ -1,6 +1,6 @@
 ## MultiPlug
 
-* Your Multiplug username and password will be that you set when you first power up the Adaptor.
+* Your Multiplug username and password will be that you set when you first powered up the Adaptor.
 
 ## Operating System 'Root' Access
 
