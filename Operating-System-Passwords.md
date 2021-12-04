@@ -4,6 +4,6 @@ If you require Operating System level access, for example for SSH, the default v
 
 * Username: pi
 
-* Password: Characters 13 to 21 as lowercase of your Serial Number printed on the side of the Adaptor case.
+* Password: Characters 13 to 21 (8 Characters) as lowercase of your Serial Number printed on the side of the Adaptor case.
 
 XXXXXXXX-XXXX-1234-4567-8XXXXXXXXXXX
