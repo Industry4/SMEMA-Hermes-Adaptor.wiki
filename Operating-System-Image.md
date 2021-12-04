@@ -6,6 +6,8 @@ To write the image to a USB stick or SD Card you will need to use the Imager:
 
 * [imager_latest.exe](https://downloads.raspberrypi.org/imager/imager_latest.exe)
 
+## What's on the latest image?
+
 | Item                | Version         |
 | ------------------- | --------------- |
 | MultiPlug           | 2.2.76          |
