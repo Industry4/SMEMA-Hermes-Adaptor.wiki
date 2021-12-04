@@ -16,3 +16,4 @@ To write the image to a USB stick or SD Card you will need to use the Imager:
 | SMEMAAdaptor.deb    | 1.0.5           |
 | SMEMAHAT.deb        | 1.0.1           |
 | wiringpi-latest.deb | 2.52            |
+| SYNC2UUID.deb       | 1.0.4           |
