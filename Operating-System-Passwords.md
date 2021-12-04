@@ -1,4 +1,4 @@
-## MultiPlug
+## MultiPlug Edge Computing Platform Access
 
 * Your Multiplug username and password will be that you set when you first powered up the Adaptor.
 
