@@ -12,6 +12,7 @@ Out-the-box, the main setup procedure will be
 * Optionally set the Adaptor's IP Address to be static or dynamic (Default is 192.168.86.1)
 * Optionally set the WiFi Country
 
+## Maintenance Tasks
 While setup is simple, we encourage you to familiar yourself with maintenance tasks such as:
 * Flashing a new [operating system image](Operating-System-Image) to the USB drive.
 * Backing up and Restoring Recipes
