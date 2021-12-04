@@ -1,0 +1,9 @@
+* Your Multiplug username and password will be that you set when you first power up the Adaptor.
+
+If you require Operating System level access, for example for SSH, the default values are below:
+
+* Username: pi
+
+* Password: Charaters 13 to 21 as lowercase of your Serial Number printed on the side of the Adaptor case.
+
+XXXXXXXX-XXXX-1234-4567-8XXXXXXXXXXX
