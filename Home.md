@@ -9,7 +9,7 @@ Out-the-box, the main setup procedure will be
 * Set a Username and Password for the MultiPlug administration account
 * Sideload the MultiPlug.Ext.Hermes software license
 * Set the IP Address of the Upstream and Downstream Hermes Equipment 
-* Optionally set the Adaptor's IP Address to be static or dynamic (Default is 192.168.86.1)
+* Optionally set the Adaptor's IP Address to be static or dynamic
 * Optionally set the WiFi Country
 
 ## Maintenance Tasks
