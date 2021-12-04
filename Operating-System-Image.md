@@ -12,7 +12,7 @@ To write the image to a USB stick or SD Card you will need to use the Imager:
 
 | Item                | Version         |
 | ------------------- | --------------- |
-| MultiPlug           | 2.2.76          |
+| MultiPlug ECP       | 2.2.76          |
 | SMEMAAdaptor.deb    | 1.0.5           |
 | SMEMAHAT.deb        | 1.0.1           |
 | wiringpi-latest.deb | 2.52            |
