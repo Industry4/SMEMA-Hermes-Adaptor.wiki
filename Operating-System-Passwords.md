@@ -1,4 +1,8 @@
+## MultiPlug
+
 * Your Multiplug username and password will be that you set when you first power up the Adaptor.
+
+## Operating System 'Root' Access
 
 If you require Operating System level access, for example for SSH, the default values are below:
 
