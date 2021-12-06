@@ -23,7 +23,7 @@ To write the image to a USB stick or SD Card you will need to use the Imager:
 | MultiPlug.Ext.RasPi.Config    | 1.0.10  |
 | MultiPlug.Ext.RasPi.GPIO      | 1.0.13  |
 | MultiPlug.Ext.MPLib           | 1.0.3   |
-| MultiPlug.Ext.Hermes          | 1.0.4   |
+| MultiPlug.Ext.Hermes          | 1.0.5   |
 | MultiPlug.Ext.Network.Sockets | 1.0.5   |
 | MultiPlug.Ext.Nuget           | 1.0.1   |
 | MultiPlug.Ext.HostAPd.Config  | 1.0.0   |
