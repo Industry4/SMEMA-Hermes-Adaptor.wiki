@@ -8,12 +8,13 @@ To write the image to a USB stick or SD Card you will need to use the Imager:
 
 * [imager_latest.exe](https://downloads.raspberrypi.org/imager/imager_latest.exe)
 
-## What's on the latest image?
+## Release Notes
+### What's on the latest image?
 
 | Item                          | Version |
 | ----------------------------- | ------- |
 | MultiPlug ECP                 | 2.2.76  |
-| SMEMAAdaptor.deb              | 1.0.10   |
+| SMEMAAdaptor.deb              | 1.0.10  |
 | SMEMAHAT.deb                  | 1.0.4   |
 | wiringpi-latest.deb           | 2.52    |
 | SYNC2UUID.deb                 | 1.0.5   |
