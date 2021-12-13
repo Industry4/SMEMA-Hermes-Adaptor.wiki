@@ -14,7 +14,7 @@ Out-the-box, the main setup procedure will be
 
 ## Maintenance Tasks
 While setup is simple, we encourage you to familiar yourself with maintenance tasks such as:
-* Flashing a new [operating system image](Operating-System-Image) to the USB drive.
+* Flashing a new [operating system image](Operating-System-Image) to the SD Card via a USB Memory Stick.
 * Backing up and Restoring Recipes
 * Updating MultiPlug, or any Extension at Runtime using either a Internet connection, or sideloading a update file
 * Connecting to the Adaptor via USB, when a network connection is not available
