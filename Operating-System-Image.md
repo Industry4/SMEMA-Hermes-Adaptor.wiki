@@ -19,18 +19,19 @@ _The following tutorial is based on Microsoft Windows._
 2. Unplug all SMEMA and Serial cables.
 3. Insert the USB Memory Stick in a `Blue` USB socket of the Adaptor.
 4. Connect the USB-C Power
-5. IF a file is found in `/boot/image` AND a SD Card is found, the Status light will `Flash Green`.
-6. IF no SD Card is found, the Status light will `Flash Red`, pressing the `Shut down` button will shutdown the Adaptor, and complete once the status light `goes out`.
-7. IF no file is found in`/boot/image`, the Status light will `Flash Red and Green`, pressing the `Shut down` button will shutdown the Adaptor, and complete once the status light `goes out`.
+5. **IF** a file is found in `/boot/image` AND a SD Card is found, the Status light will `Flash Green`.
+6. **IF** no SD Card is found, the Status light will `Flash Red`, pressing the `Shut down` button will shutdown the Adaptor, and complete once the status light `goes out`.
+7. **IF** no file is found in`/boot/image`, the Status light will `Flash Red and Green`, pressing the `Shut down` button will shutdown the Adaptor, and complete once the status light `goes out`.
 8. With the status light `Flashing Green`, press the `Shut down` button to start the upgrade to the SD Card.
 9. The status light will turn to 'Steady Red'.
 10. This can take around 10 minutes to complete.
 11. Once Complete the status light will turn to 'Steady Green'.
 12. Disconnect the power only when when the status light `goes off`
+13. Remove the USB Memory Stick.
 
-* 1 Beep: 
-* 2 Beeps:
-* 3 Beeps:
+* 1 Beep: Unzipping Image.
+* 2 Beeps: Saving Image to SD Card.
+* 3 Beeps: Completed, shutting down.
 
 ## SMEMA Hermes Adaptor Operating System
 
