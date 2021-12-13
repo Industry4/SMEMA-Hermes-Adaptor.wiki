@@ -1,10 +1,8 @@
-## USB Memory Stick Imager
-### Preparation
-* Create a [USB-Memory-Stick-Imager](USB-Memory-Stick-Imager)
+## Upgrading
+## Preparation
+* Create a [USB Memory Stick Imager](USB-Memory-Stick-Imager)
 
-
-
-### Conducting an Upgrade
+## Executing an Upgrade
 1. Make sure the Adaptor is shutdown and powered off.
 2. Unplug all SMEMA and Serial cables.
 3. Insert the USB Memory Stick in a `Blue` USB socket of the Adaptor.
