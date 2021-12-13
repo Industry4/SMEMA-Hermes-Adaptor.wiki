@@ -8,8 +8,8 @@
 7. Navigate to the download location of the `SMEMA Adaptor USB Imager file`, click Open
 8. Option: Storage, select the USB Memory Stick.
 9. Click `Write`
-
-* Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC.
+10. Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC.
+11. Place the `smemahermesadaptor-X-X-X.img.gz` image (Found Below) in the `Boot` drive in the `image` folder of the USB Memory Stick Imager.
 
 ## SMEMA Hermes Adaptor Operating System
 
