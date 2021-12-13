@@ -1,9 +1,9 @@
 ## Upgrading
-## Preparation
+### Preparation
 1. Create a [USB Memory Stick Imager](USB-Memory-Stick-Imager)
 2. Place the `smemahermesadaptor-X-X-X.img.gz` file (Found Below) in the `image` folder of the `Boot` drive of the USB Memory Stick.
 
-## Executing an Upgrade
+### Executing an Upgrade
 1. Make sure the Adaptor is shutdown and powered off.
 2. Unplug all SMEMA and Serial cables.
 3. Insert the USB Memory Stick in a `Blue` USB socket of the Adaptor.
