@@ -2,15 +2,15 @@
 _The following tutorial is based on Microsoft Windows._
 
 1. You will need a USB Memory Stick with at least 16GB of storage
-2. Download the Raspberry Pi imager: [imager_latest.exe](https://downloads.raspberrypi.org/imager/imager_latest.exe)
+2. Download the Windows Imager program: [imager_latest.exe](https://downloads.raspberrypi.org/imager/imager_latest.exe)
 3. Download the `SMEMA Adaptor USB Imager file`: 
 4. Warning: The USB Stick will be wiped of all data.
-5. Run the Raspberry Pi imager
-6. Option: Operating System, select `Use custom`
-7. Navigate to the download location of the `SMEMA Adaptor USB Imager file`, click Open
-8. Option: Storage, select the USB Memory Stick.
-9. Click `Write`
-10. Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC.
+5. Run the Raspberry Pi imager...
+6. Operating System Option: select `Use custom`.
+7. Navigate to the download location of the `SMEMA Adaptor USB Imager file`, click Open.
+8. Storage Option: select the USB Memory Stick.
+9. Click `Write`.
+10. Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC, an `boot` drive should appear in 'My Computer'.
 11. Place the `smemahermesadaptor-X-X-X.img.gz` image (Found Below) in the `Boot` drive in the `image` folder of the USB Memory Stick Imager.
 
 ## SMEMA Hermes Adaptor Operating System
