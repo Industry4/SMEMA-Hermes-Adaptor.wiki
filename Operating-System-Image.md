@@ -1,12 +1,25 @@
+## USB Memory Stick Imager
+1. You will need a USB Memory Stick with at least 16GB of storage
+2. Download the Raspberry Pi imager: [imager_latest.exe](https://downloads.raspberrypi.org/imager/imager_latest.exe)
+3. Download the `SMEMA Adaptor USB Imager file`: 
+4. Warning: The USB Stick will be wiped of all data.
+5. Run the Raspberry Pi imager
+6. Option: Operating System, select `Use custom`
+7. Navigate to the download location of the `SMEMA Adaptor USB Imager file`, click Open
+8. Option: Storage, select the USB Memory Stick.
+9. Click `Write`
+
+* Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC.
+
+## SMEMA Hermes Adaptor Operating System
+
 The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Download                                                                                                              | Version | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ----- | ----------------------------------------------------------------------------- |
 | [smemahermesadaptor-1-0-1.img.gz](https://drive.google.com/file/d/1EPIca-cjx3BVf8u8xxLyRHYW8y8qIiIF/view?usp=sharing) | 1.0.1   | 742MB | 84570febaffa3995e4baeecfb017e9432185c92a305e090c240fcd62afbda9e6 |
 
-To write the image to a USB stick or SD Card you will need to use the Imager:
-
-* [imager_latest.exe](https://downloads.raspberrypi.org/imager/imager_latest.exe)
+* Place this image in the `Boot` drive in the `image` folder of the USB Memory Stick Imager, created above.
 
 ## Release Notes
 ### What's on the latest image?
