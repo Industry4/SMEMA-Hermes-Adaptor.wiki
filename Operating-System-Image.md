@@ -7,7 +7,7 @@
 1. Make sure the Adaptor is shutdown and powered off.
 2. Unplug all SMEMA and Serial cables.
 3. Insert the USB Memory Stick in a `Blue` USB socket of the Adaptor.
-4. Connect the USB-C Power
+4. Connect the USB-C Power and Wait for the Adaptor to boot.
 5. **IF** a file is found in `/boot/image` **AND** a SD Card is found, the Status light will `Flash Green`.
 6. **IF** no SD Card is found, the Status light will `Flash Red`, pressing the `Shut down` button will shut down the Adaptor, and complete once the status light `goes out`.
 7. **IF** no file is found in`/boot/image`, the Status light will `Flash Red and Green`, pressing the `Shut down` button will shutdown the Adaptor, and complete once the status light `goes out`.
