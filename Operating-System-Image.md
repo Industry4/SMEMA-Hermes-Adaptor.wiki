@@ -22,7 +22,7 @@ _The following tutorial is based on Microsoft Windows._
 5. IF a file is found in `/boot/image` AND a SD Card is found, the Status light will `Flash Green`.
 6. IF no SD Card is found, the Status light will `Flash Red`, pressing the `Shut down` button will shutdown the Adaptor, and complete once the status light `goes out`.
 7. IF no file is found in`/boot/image`, the Status light will `Flash Red and Green`, pressing the `Shut down` button will shutdown the Adaptor, and complete once the status light `goes out`.
-8. With the status light `Flashing Green', press the `Shut down` button to start the upgrade to the SD Card.
+8. With the status light `Flashing Green`, press the `Shut down` button to start the upgrade to the SD Card.
 
 
 ## SMEMA Hermes Adaptor Operating System
