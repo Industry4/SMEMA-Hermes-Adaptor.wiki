@@ -11,8 +11,8 @@ _The following tutorial is based on Microsoft Windows._
 7. Navigate to the download location of the `SMEMA Adaptor USB Imager file`, click Open.
 8. Storage Option: select the USB Memory Stick.
 9. Click `Write`.
-10. Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC, an `boot` drive should appear in 'My Computer'.
-11. Place the `smemahermesadaptor-X-X-X.img.gz` image (Found Below) in the `image` folder of the `Boot` drive of the USB Memory Stick.
+10. Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC, an `Boot` drive should appear in 'My Computer'.
+11. Place the `smemahermesadaptor-X-X-X.img.gz` file (Found Below) in the `image` folder of the `Boot` drive of the USB Memory Stick.
 
 ### Conducting an Upgrade
 1. Make sure the Adaptor is shutdown and powered off.
@@ -28,7 +28,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ----- | ----------------------------------------------------------------------------- |
 | [smemahermesadaptor-1-0-1.img.gz](https://drive.google.com/file/d/1EPIca-cjx3BVf8u8xxLyRHYW8y8qIiIF/view?usp=sharing) | 1.0.1   | 742MB | 84570febaffa3995e4baeecfb017e9432185c92a305e090c240fcd62afbda9e6 |
 
-* Place this image in the `image` folder of the `Boot` drive of the USB Memory Stick Imager, that was created above.
+* Place this file in the `image` folder of the `Boot` drive of the USB Memory Stick Imager, that was created above.
 
 ## Release Notes
 ### What's on the latest image?
