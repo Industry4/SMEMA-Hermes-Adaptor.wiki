@@ -12,7 +12,7 @@ _The following tutorial is based on Microsoft Windows._
 8. Storage Option: select the USB Memory Stick.
 9. Click `Write`.
 10. Once write is completed, remove, and reinsert the USB Memory Stick into your Windows PC, an `boot` drive should appear in 'My Computer'.
-11. Place the `smemahermesadaptor-X-X-X.img.gz` image (Found Below) in the `image` folder of the `Boot` of the USB Memory Stick.
+11. Place the `smemahermesadaptor-X-X-X.img.gz` image (Found Below) in the `image` folder of the `Boot` drive of the USB Memory Stick.
 
 ### Conducting an Upgrade
 1. Make sure the Adaptor is shutdown and powered off.
