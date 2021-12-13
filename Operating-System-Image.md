@@ -26,8 +26,9 @@ _The following tutorial is based on Microsoft Windows._
 9. The status light will turn to 'Steady Red'.
 10. This can take around **10 minutes** to complete.
 11. Once Complete the status light will turn to 'Steady Green'.
-12. Disconnect the power only when when the status light `goes off`
+12. Disconnect the USB-C power only when when the status light `goes off`
 13. Remove the USB Memory Stick.
+14. Reconnect the USB-C power.
 
 * 1 Beep: Unzipping Image.
 * 2 Beeps: Saving Image to SD Card.
