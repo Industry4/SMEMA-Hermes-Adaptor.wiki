@@ -14,10 +14,11 @@
 8. With the status light `Flashing Green`, press the `Shut down` button to start the upgrade to the SD Card.
 9. The status light will turn to `Steady Red`.
 10. This can take around **10 minutes** to complete.
-11. Once Complete the status light will turn to 'Steady Green'.
+11. Once complete the status light will turn to 'Steady Green'.
 12. Disconnect the USB-C power only when when the status light `goes off`
 13. Remove the USB Memory Stick.
 14. Reconnect the USB-C power.
+15. The Adaptor will conduct multiple reboots as it installs itself. Leave it for at least 5 minutes to settle.
 
 * 1 Beep: Unzipping Image.
 * 2 Beeps: Saving Image to SD Card.
