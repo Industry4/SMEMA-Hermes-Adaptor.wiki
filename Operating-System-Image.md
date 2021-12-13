@@ -1,6 +1,6 @@
 ## Upgrading
 ## Preparation
-1 Create a [USB Memory Stick Imager](USB-Memory-Stick-Imager)
+1. Create a [USB Memory Stick Imager](USB-Memory-Stick-Imager)
 2. Place the `smemahermesadaptor-X-X-X.img.gz` file (Found Below) in the `image` folder of the `Boot` drive of the USB Memory Stick.
 
 ## Executing an Upgrade
