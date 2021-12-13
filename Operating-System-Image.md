@@ -1,6 +1,6 @@
 ## USB Memory Stick Imager
 ### Preparation
-_The following tutorial is based on Microsoft Windows._
+* Create a [USB-Memory-Stick-Imager](USB-Memory-Stick-Imager)
 
 
 
