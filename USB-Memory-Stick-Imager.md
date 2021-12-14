@@ -2,7 +2,7 @@ _The following tutorial is based on Microsoft Windows._
 
 1. You will need a USB Memory Stick with at least 16GB of storage
 2. Download the `Windows Imager program`: [imager_latest.exe](https://downloads.raspberrypi.org/imager/imager_latest.exe)
-3. Download the `SMEMA Adaptor USB Imager file`: 
+3. Download the `SMEMA Adaptor USB Imager file`: [adaptor-imager.img.gz](https://drive.google.com/file/d/1OCWgYQfR7kd_KohrD31ttN0HopWzciYL/view?usp=sharing)
 4. Warning: The USB Stick will be wiped of all data.
 5. Run the `Windows Imager program`.
 6. Operating System Option: select `Use custom`.
