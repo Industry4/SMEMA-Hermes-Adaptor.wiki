@@ -37,22 +37,23 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 ## Release Notes
 ### What's on the latest image?
 
-| Item                          | Version |
-| ----------------------------- | ------- |
-| MultiPlug ECP                 | 2.2.76  |
-| SMEMAAdaptor.deb              | 1.0.10  |
-| SMEMAHAT.deb                  | 1.0.4   |
-| wiringpi-latest.deb           | 2.52    |
-| SYNC2UUID.deb                 | 1.0.5   |
-| MultiPlug.Ext.Recipe.File     | 1.0.14  |
-| MultiPlug.Ext.Thm.Default2016 | 1.0.24  |
-| MultiPlug.Ext.Ports           | 1.0.10  |
-| MultiPlug.Ext.RasPi.Config    | 1.0.10  |
-| MultiPlug.Ext.RasPi.GPIO      | 1.0.13  |
-| MultiPlug.Ext.MPLib           | 1.0.3   |
-| MultiPlug.Ext.Hermes          | 1.0.5   |
-| MultiPlug.Ext.Network.Sockets | 1.0.5   |
-| MultiPlug.Ext.Nuget           | 1.0.1   |
-| MultiPlug.Ext.HostAPd.Config  | 1.0.0   |
+| Item                          | Version  |
+| ----------------------------- | -------- |
+| Debian (32 Bit) No Desktop    | Bullseye |
+| MultiPlug ECP                 | 2.2.76   |
+| SMEMAAdaptor.deb              | 1.0.10   |
+| SMEMAHAT.deb                  | 1.0.4    |
+| wiringpi-latest.deb           | 2.52     |
+| SYNC2UUID.deb                 | 1.0.5    |
+| MultiPlug.Ext.Recipe.File     | 1.0.14   |
+| MultiPlug.Ext.Thm.Default2016 | 1.0.24   |
+| MultiPlug.Ext.Ports           | 1.0.10   |
+| MultiPlug.Ext.RasPi.Config    | 1.0.10   |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.13   |
+| MultiPlug.Ext.MPLib           | 1.0.3    |
+| MultiPlug.Ext.Hermes          | 1.0.5    |
+| MultiPlug.Ext.Network.Sockets | 1.0.5    |
+| MultiPlug.Ext.Nuget           | 1.0.1    |
+| MultiPlug.Ext.HostAPd.Config  | 1.0.0    |
 
 
