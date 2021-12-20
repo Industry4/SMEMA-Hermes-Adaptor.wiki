@@ -20,9 +20,19 @@
 14. Reconnect the USB-C power.
 15. The Adaptor will conduct multiple reboots as it installs itself. Leave it for at least 5 minutes to settle.
 
-* 1 Beep: Unzipping Image.
-* 2 Beeps: Saving Image to SD Card.
-* 3 Beeps: Completed, shutting down.
+### Upgrade Notifications
+
+| Notification             | Meaning                                  | Action                        |
+| ------------------------ | ---------------------------------------- | ----------------------------- |
+| Slow Red Flash           | Expanding File System                    | Wait                          |
+| 1 Beep                   | Unzipping Image                          | Wait                          |
+| 2 Beeps                  | Saving Image to SD Card                  | Wait                          |
+| 3 Beeps                  | Completed, shutting down                 | Wait                          |
+| Fast Red Flash           | No SD Card is found                      | Press button once to shutdown |
+| Fast Red and Green Flash | No `.img.gz` file found in `/boot/image` | Press button once to shutdown |
+
+
+
 
 ## SMEMA Hermes Adaptor Operating System
 
