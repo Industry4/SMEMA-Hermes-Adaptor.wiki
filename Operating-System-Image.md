@@ -8,17 +8,15 @@
 2. Unplug all SMEMA and Serial cables.
 3. Insert the USB Memory Stick in a `Blue` USB socket of the Adaptor.
 4. Connect the USB-C Power and Wait for the Adaptor to boot.
-5. **IF** a file is found in `/boot/image` **AND** a SD Card is found, the Status light will `Flash Green`.
-6. **IF** no SD Card is found, the Status light will `Flash Red`, pressing the `Shut down` button will shut down the Adaptor, and complete once the status light `goes out`.
-7. **IF** no file is found in`/boot/image`, the Status light will `Flash Red and Green`, pressing the `Shut down` button will shutdown the Adaptor, and complete once the status light `goes out`.
-8. With the status light `Flashing Green`, press the `Shut down` button to start the upgrade to the SD Card.
-9. The status light will turn to `Steady Red`.
-10. This can take around **10 minutes** to complete.
-11. Once complete the status light will turn to 'Steady Green'.
-12. Disconnect the USB-C power only when when the status light `goes off`
-13. Remove the USB Memory Stick.
-14. Reconnect the USB-C power.
-15. The Adaptor will conduct multiple reboots as it installs itself. Leave it for at least 5 minutes to settle.
+5. See the [Upgrade Notification below](Operating-System-Image#upgrade-notifications).
+6. With the status light `Flashing Green`, press the `Shut down` button to start the upgrade to the SD Card.
+7. The status light will turn to `Steady Red`.
+8. This can take around **10 minutes** to complete.
+9. Once complete the status light will turn to 'Steady Green'.
+10. Disconnect the USB-C power only when when the status light `goes off`
+11. Remove the USB Memory Stick.
+12. Reconnect the USB-C power.
+13. The Adaptor will conduct multiple reboots as it installs itself. Leave it for at least 5 minutes to settle.
 
 ### Upgrade Notifications
 
