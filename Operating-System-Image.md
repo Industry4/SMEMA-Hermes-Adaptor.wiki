@@ -23,7 +23,7 @@
 | Notification                   | Meaning                                  | Action                             |
 | ------------------------------ | ---------------------------------------- | ---------------------------------- |
 | Steady Red                     | Power ON                                 | None                               |
-| Steady Red (After Green Flash) | Updating                                 | None                               |
+| Steady Red with Fan ON         | Updating                                 | None                               |
 | Slow Red Flash                 | Expanding File System                    | Wait                               |
 | Flash Green Flash              | Upgrade can start                        | Press button once to start upgrade |
 | 1 Beep                         | Unzipping Image                          | Wait                               |
