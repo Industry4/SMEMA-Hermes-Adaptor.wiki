@@ -20,14 +20,17 @@
 
 ### Upgrade Notifications
 
-| Notification             | Meaning                                  | Action                        |
-| ------------------------ | ---------------------------------------- | ----------------------------- |
-| Slow Red Flash           | Expanding File System                    | Wait                          |
-| 1 Beep                   | Unzipping Image                          | Wait                          |
-| 2 Beeps                  | Saving Image to SD Card                  | Wait                          |
-| 3 Beeps                  | Completed, shutting down                 | Wait                          |
-| Fast Red Flash           | No SD Card is found                      | Press button once to shutdown |
-| Fast Red and Green Flash | No `.img.gz` file found in `/boot/image` | Press button once to shutdown |
+| Notification                   | Meaning                                  | Action                             |
+| ------------------------------ | ---------------------------------------- | ---------------------------------- |
+| Steady Red                     | Power ON                                 | None                               |
+| Steady Red (After Green Flash) | Updating                                 | None                               |
+| Slow Red Flash                 | Expanding File System                    | Wait                               |
+| Flash Green Flash              | Upgrade can start                        | Press button once to start upgrade |
+| 1 Beep                         | Unzipping Image                          | Wait                               |
+| 2 Beeps                        | Saving Image to SD Card                  | Wait                               |
+| 3 Beeps                        | Completed, shutting down                 | Wait                               |
+| Fast Red Flash                 | No SD Card is found                      | Press button once to shutdown      |
+| Fast Red and Green Flash       | No `.img.gz` file found in `/boot/image` | Press button once to shutdown      |
 
 
 
