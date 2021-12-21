@@ -13,7 +13,7 @@
 7. The status light will turn to `Steady Red`.
 8. This can take around **10 minutes** to complete.
 9. Once complete the status light will turn to 'Steady Green'.
-10. Disconnect the USB-C power only when when the status light `goes off`
+10. When the green status light goes off disconnect the USB-C power.
 11. Remove the USB Memory Stick.
 12. Reconnect the USB-C power.
 13. The Adaptor will conduct multiple reboots as it installs itself. Leave it for at least 5 minutes to settle.
