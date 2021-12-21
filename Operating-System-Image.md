@@ -31,6 +31,7 @@
 | 3 Beeps                        | Completed, shutting down                 | Wait                               |
 | Fast Red Flash                 | No SD Card is found                      | Press button once to shutdown      |
 | Fast Red and Green Flash       | No `.img.gz` file found in `/boot/image` | Press button once to shutdown      |
+| Steady Green                   | Update Complete. Shutting down           | Wait for light to go out           |
 
 
 
