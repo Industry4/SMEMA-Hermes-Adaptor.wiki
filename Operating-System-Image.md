@@ -10,7 +10,7 @@
 4. Connect the USB-C Power and Wait for the Adaptor to boot.
 5. See the [Upgrade Notification below](Operating-System-Image#upgrade-notifications).
 6. With the status light `Flashing Green`, press the Adaptor button to start the upgrade to the SD Card.
-7. The status light will turn to `Steady Red`.
+7. The status light will turn `Steady Red`.
 8. This can take around **10 minutes** to complete.
 9. Once complete the status light will turn `Steady Green`.
 10. When the green status light goes off disconnect the USB-C power.
