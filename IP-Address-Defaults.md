@@ -1,3 +1,5 @@
+During first powerup the Adaptor will have the following static IP Addresses. These can be changed to other static IP Addresses or DHCP can be enabled.
+
 | NIC             | Static IP Address |
 | --------------- | ----------------- |
 | Ethernet (Eth0) | 192.168.1.86      |
