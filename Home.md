@@ -50,7 +50,7 @@ MultiPlug Network discovery Apps:
 * [For Microsoft Windows](https://windows.multiplug.app/bin/DesktopSetup.exe)
 * [For Android](https://play.google.com/store/apps/details?id=uk.britishsystems.multiplug)
 
-### MultiPlug Edge Computing Platform
+### MultiPlug Edge Computing Platform (ECP)
 
 If you want to create your own image, or install MultiPlug on a different computer:
 
