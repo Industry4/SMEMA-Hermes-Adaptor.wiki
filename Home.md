@@ -6,7 +6,7 @@ Product details can be found at [the-hermes-standard-smema-adaptor.info](https:/
 ## Quick Start
 Out-the-box, the main setup procedure will be
 * Connecting to the Adaptor via Ethernet or USB
-* Set a Username and Password for the MultiPlug administration account
+* Set a Username and Password for the MultiPlug ECP administration account
 * Sideload the MultiPlug.Ext.Hermes software license
 * Set the IP Address of the Upstream and Downstream Hermes Equipment 
 * Optionally set the Adaptor's IP Address to be static or dynamic
