@@ -42,7 +42,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Download                                                                                                              | Version | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ----- | ----------------------------------------------------------------------------- |
-| [smemahermesadaptor-1-0-2.img.gz](https://docs.google.com/uc?export=download&id=1BhJfABiY6dQ4ZlGXj01L2klPMSHu2fnx) | 1.0.2   | 993MB | 695ad6cdb341df5a1f917b18830e21d46ac5f05f2a7a09585f4bf5400cd91c80 |
+| [smemahermesadaptor-1-0-3.img.gz](https://drive.google.com/file/d/1OxurDxsTWqZhyurRvOF7Hgu7xMnrC-vB/view?usp=sharing) | 1.0.3   | 996MB | d93a9200d39eeade75cbc595c5a75a582c66b6f771c9eb52460a5d8b205d2981 |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](USB-Memory-Stick-Imager), that was created above.
 
@@ -52,20 +52,21 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | Item                          | Version  |
 | ----------------------------- | -------- |
 | Debian (32 Bit) No Desktop    | Bullseye |
-| MultiPlug ECP                 | 2.2.76   |
+| MultiPlug ECP                 | 2.2.78   |
 | SMEMAAdaptor.deb              | 1.0.10   |
 | SMEMAHAT.deb                  | 1.0.4    |
 | wiringpi-latest.deb           | 2.52     |
-| adaptorsetup.deb              | 1.0.1    |
+| adaptorsetup.deb              | 1.0.2    |
 | MultiPlug.Ext.Recipe.File     | 1.0.14   |
-| MultiPlug.Ext.Thm.Default2016 | 1.0.24   |
+| MultiPlug.Ext.Thm.Default2016 | 1.0.26   |
 | MultiPlug.Ext.Ports           | 1.0.10   |
-| MultiPlug.Ext.RasPi.Config    | 1.0.11   |
+| MultiPlug.Ext.RasPi.Config    | 1.0.12   |
 | MultiPlug.Ext.RasPi.GPIO      | 1.0.13   |
 | MultiPlug.Ext.MPLib           | 1.0.3    |
 | MultiPlug.Ext.Hermes          | 1.0.5    |
 | MultiPlug.Ext.Network.Sockets | 1.0.5    |
 | MultiPlug.Ext.Nuget           | 1.0.1    |
 | MultiPlug.Ext.HostAPd.Config  | 1.0.0    |
+| MultiPlug.Ext.IFTTT           | 1.0.18   |
 
 
