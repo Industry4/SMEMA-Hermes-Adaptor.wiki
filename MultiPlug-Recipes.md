@@ -4,7 +4,8 @@ Recipes are the configuration of the Extensions, they can be installed as a coll
 * [MultiPlug.Ext.Hermes.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/quentin/MultiPlug.Ext.Hermes.json)
 * [MultiPlug.Ext.Network.Sockets.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/quentin/MultiPlug.Ext.Network.Sockets.json)
 * [MultiPlug.Ext.RasPi.GPIO.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/quentin/MultiPlug.Ext.RasPi.GPIO.json)
-Right click and use Save link as
+
+_Right click and use Save link as_
 
 ## Austin
 
