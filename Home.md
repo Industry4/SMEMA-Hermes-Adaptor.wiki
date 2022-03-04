@@ -1,3 +1,5 @@
+Product details can be found at [the-hermes-standard-smema-adaptor.info](https://www.the-hermes-standard-smema-adaptor.info/)
+
 ## SMEMA Hermes Adaptor
 * Quentin - SMT Single Lane - [Datasheet](https://www.the-hermes-standard-smema-adaptor.info/datasheets/SMEMA-Hermes-Adaptor-Mk3SL45-Datasheet.pdf)
 * Austin - SMT Dual Single Lane
