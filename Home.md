@@ -4,7 +4,6 @@ Product details can be found at [the-hermes-standard-smema-adaptor.info](https:/
 * Quentin - SMT Single Lane - [Datasheet](https://www.the-hermes-standard-smema-adaptor.info/datasheets/SMEMA-Hermes-Adaptor-Mk3SL45-Datasheet.pdf)
 * Austin - SMT Dual Single Lane
 
-Product details can be found at [the-hermes-standard-smema-adaptor.info](https://www.the-hermes-standard-smema-adaptor.info/)
 ## Quick Start
 Out-the-box, the main setup procedure will be
 * Connecting to the Adaptor via Ethernet or USB
