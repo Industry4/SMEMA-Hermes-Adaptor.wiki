@@ -13,7 +13,7 @@ Out-the-box, the main setup procedure will be
 * Set the Adaptor's IP Address to be static or dynamic
 
 ## MultiPlug Extension MultiPlug.Ext.Hermes
-* The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and has it's own [Wiki Page.](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)
+The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and has it's own [Wiki Page.](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)
 
 ## Maintenance Tasks
 While setup is simple, we encourage you to familiar yourself with maintenance tasks such as:
