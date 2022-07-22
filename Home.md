@@ -41,13 +41,13 @@ You can also download here and sideload the following Extensions
 * [MultiPlug.Ext.Hermes](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes/)
 * [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/)
 * [MultiPlug.Ext.Network.Sockets](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.Sockets/)
-* [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.Sockets/)
-* [MultiPlug.Ext.Ports](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Ports/)
+* [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config)
+* [MultiPlug.Ext.SerialPort](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/)
 
 ### Productivity Apps
 MultiPlug Network discovery Apps:
 
-* [For Microsoft Windows](https://windows.multiplug.app/bin/DesktopSetup.exe)
+* [For Microsoft Windows](https://windows.multiplug.app/)
 * [For Android](https://play.google.com/store/apps/details?id=uk.britishsystems.multiplug)
 
 ### MultiPlug Edge Computing Platform (ECP)
