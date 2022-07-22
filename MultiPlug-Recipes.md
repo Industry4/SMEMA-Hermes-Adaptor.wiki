@@ -9,5 +9,7 @@ Recipes are the configuration of the Extensions, they can be installed as a coll
 _Right click and use Save link as_
 
 ## Austin (Dual Lane)
+* [MultiPlug.Ext.RasPi.GPIO.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/austin/MultiPlug.Ext.RasPi.GPIO.json)
+* [MultiPlug.Ext.SerialPort.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/austin/MultiPlug.Ext.SerialPort.json)
 
 _Right click and use Save link as_
