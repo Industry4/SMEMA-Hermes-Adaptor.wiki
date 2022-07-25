@@ -42,7 +42,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Download                                                                                                              | Version | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ----- | ----------------------------------------------------------------------------- |
-| [smemahermesadaptor-1-0-3.img.gz](https://drive.google.com/file/d/1OxurDxsTWqZhyurRvOF7Hgu7xMnrC-vB/view?usp=sharing) | 1.0.3   | 996MB | d93a9200d39eeade75cbc595c5a75a582c66b6f771c9eb52460a5d8b205d2981 |
+| [smemahermesadaptor-1-0-4.img.gz](https://drive.google.com/file/d/1V1S23QvI4aD0O2ssg4QVe6WBkVaO2-ER/view?usp=sharing) | 1.0.4   | 0.99GB | 70b9689d05734698929382a9ec1bd08ef9b9645a04856fba62cd4fcd47c1dd54 |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](USB-Memory-Stick-Imager), that was created above.
 
@@ -52,7 +52,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | Item                          | Version  |
 | ----------------------------- | -------- |
 | Debian (32 Bit) No Desktop    | Bullseye |
-| MultiPlug ECP                 | 2.2.78   |
+| MultiPlug ECP                 | 2.2.80   |
 | SMEMAAdaptor.deb              | 1.0.10   |
 | SMEMAHAT.deb                  | 1.0.4    |
 | wiringpi-latest.deb           | 2.52     |
@@ -63,7 +63,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | MultiPlug.Ext.RasPi.Config    | 1.0.12   |
 | MultiPlug.Ext.RasPi.GPIO      | 1.0.13   |
 | MultiPlug.Ext.MPLib           | 1.0.3    |
-| MultiPlug.Ext.Hermes          | 1.0.5    |
+| MultiPlug.Ext.Hermes          | 1.0.8    |
 | MultiPlug.Ext.Network.Sockets | 1.0.5    |
 | MultiPlug.Ext.Nuget           | 1.0.1    |
 | MultiPlug.Ext.HostAPd.Config  | 1.0.0    |
