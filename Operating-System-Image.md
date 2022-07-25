@@ -67,6 +67,5 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | MultiPlug.Ext.Network.Sockets | 1.0.5    |
 | MultiPlug.Ext.Nuget           | 1.0.1    |
 | MultiPlug.Ext.HostAPd.Config  | 1.0.0    |
-| MultiPlug.Ext.IFTTT           | 1.0.18   |
 
 
