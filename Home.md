@@ -5,12 +5,19 @@ Product details can be found at [the-hermes-standard-smema-adaptor.info](https:/
 * Austin - SMT Dual Single Lane
 
 ## Quick Start
-Out-the-box, the main setup procedure will be
-* Connecting to the Adaptor via Ethernet
-* Set a Username and Password for the MultiPlug ECP administration account
-* Sideload the MultiPlug.Ext.Hermes software license
-* Set the IP Address of the Upstream and Downstream Hermes Equipment 
-* Set the Adaptor's IP Address to be static or dynamic
+A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=XGyG1Z2MZOE) is available to watch and we encourage you to subscribe [to the channel](https://www.youtube.com/channel/UCKCFFDMeSOTfL5hVzUnTFPg) to receive notifications of the latest updates.
+
+The video details
+1. **Reserve IP Address** - Ask your IT team to Reserve a IP Address based on the MAC Address found on the box. This will give the Adaptor a static IP Address.
+2. **Install and use the Windows Discovery App** - https://windows.multiplug.app/
+
+3. **Set a Super User Username and Password for MultiPlug** - Don't use sensitive passwords
+4. **Set the IP Address and Port Number of the Upstream Hermes** - Extensions > Network Sockets > [Client] > Setup
+Machine.
+5. **Set the Port Number of the Downstream Hermes Machine.** - Extensions > Network Sockets > [Endpoints] > Setup
+6. **Change the Hermes Machine ID and Lane** - Extensions > IPC HERMES 9852 > [Lane] > Setup > Identification
+7. **Install the MultiPlug.Ext.Hermes software licence** - _(may not be required)_ Extensions > IPC HERMES 9852 > About > Add Software Licence
+8. **Restart the Adaptor**
 
 ## MultiPlug MultiPlug.Ext.Hermes Software Extension
 The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and has it's own [Wiki Page.](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)
