@@ -58,14 +58,14 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | wiringpi-latest.deb           | 2.52     |
 | adaptorsetup.deb              | 1.0.2    |
 | MultiPlug.Ext.Recipe.File     | 1.0.14   |
-| MultiPlug.Ext.Thm.Default2016 | 1.0.26   |
-| MultiPlug.Ext.Ports           | 1.0.10   |
+| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |
+| MultiPlug.Ext.SerialPort      | 1.0.1    |
 | MultiPlug.Ext.RasPi.Config    | 1.0.12   |
-| MultiPlug.Ext.RasPi.GPIO      | 1.0.13   |
-| MultiPlug.Ext.MPLib           | 1.0.3    |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   |
+| MultiPlug.Ext.MPLib           | 1.0.8    |
 | MultiPlug.Ext.Hermes          | 1.0.8    |
-| MultiPlug.Ext.Network.Sockets | 1.0.5    |
-| MultiPlug.Ext.Nuget           | 1.0.1    |
+| MultiPlug.Ext.Network.Sockets | 1.0.10   |
+| MultiPlug.Ext.Nuget           | 1.0.4    |
 | MultiPlug.Ext.HostAPd.Config  | 1.0.0    |
 
 
