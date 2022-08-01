@@ -13,5 +13,5 @@ Out-the-box and included on the operating system software image will be a set of
 * Setting of network host names
 * Setting of the Adaptor IP Address
 * Displays the resources of the Adaptor
-### MultiPlug.Ext.Ports
+### MultiPlug.Ext.SerialPort
 * Read and Write to the Adaptor's serial port. Useful for Conveyor integration and Barcode scanning. 
