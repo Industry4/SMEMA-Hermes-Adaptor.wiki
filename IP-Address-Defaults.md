@@ -2,6 +2,6 @@ During first power-up the Adaptor will have the following static IP Addresses. T
 
 | NIC             | Static IP Address |
 | --------------- | ----------------- |
-| Ethernet (Eth0) | 192.168.1.86      |
+| Ethernet (Eth0) | DHCP              |
 | WiFi (Wlan0)    | 192.168.86.1      |
 | USB (Usb0)      | 192.168.97.1      |
