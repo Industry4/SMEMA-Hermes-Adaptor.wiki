@@ -19,6 +19,12 @@ Machine.
 7. **Install the MultiPlug.Ext.Hermes software licence** - _(may not be required)_ Extensions > IPC HERMES 9852 > About > Add Software Licence
 8. **Restart the Adaptor**
 
+## Videos
+**[SMEMA Hermes Adaptor YouTube Channel](https://www.youtube.com/channel/UCKCFFDMeSOTfL5hVzUnTFPg)**
+
+* [Unboxing and Setup](https://www.youtube.com/watch?v=XGyG1Z2MZOE)
+* [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
+
 ## MultiPlug.Ext.Hermes Software Extension
 The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages:
 ### Setup & Tutorials
