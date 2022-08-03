@@ -61,11 +61,13 @@ Recipes are the configurations for the individual MultiPlug Extensions which bui
 ### Extensions
 You can also download here and sideload the following Extensions
 
-* [MultiPlug.Ext.Hermes](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes/)
-* [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/)
-* [MultiPlug.Ext.Network.Sockets](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.Sockets/)
-* [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config)
-* [MultiPlug.Ext.SerialPort](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/)
+| Extension Nuget                |                                          |
+| ------------------------------ | ---------------------------------------- |
+| [MultiPlug.Ext.Hermes](https://www.nuget.org/packages/MultiPlug.Ext.Hermes/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes/) |
+| [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/) |
+| [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config/) |
+| [MultiPlug.Ext.SerialPort](https://www.nuget.org/packages/MultiPlug.Ext.SerialPort/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) |
+| [MultiPlug.Ext.Network.Sockets](https://www.nuget.org/packages/MultiPlug.Ext.Network.Sockets/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.Sockets/) |
 
 ### Productivity Apps
 MultiPlug Network discovery Apps:
