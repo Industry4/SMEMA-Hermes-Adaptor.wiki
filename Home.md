@@ -20,11 +20,22 @@ Machine.
 8. **Restart the Adaptor**
 
 ## MultiPlug.Ext.Hermes Software Extension
-The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages
+The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages:
 ### Setup & Tutorials
 * [MultiPlug.Ext.Hermes Wiki](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)
 ### Software Bugs & Roadmap Enhancements
 * [MultiPlug.Ext.Hermes Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
+### Software Licensing
+* [4IR.UK Licensing Portal](https://www.4ir.uk/support/licensing/hermes/)
+
+## MultiPlug Edge Computing Platform
+The Adaptor's platform software is [MultiPlug](https://www.multiplug.app/) and it has it's own Support pages:
+### Setup & Tutorials
+* [MultiPlug Wiki](https://github.com/British-Systems/MultiPlug/wiki)
+### Software Bugs & Roadmap Enhancements
+* [MultiPlug Issues](https://github.com/British-Systems/MultiPlug/issues)
+### Software Licensing
+* [4IR.UK Licensing Portal](https://www.4ir.uk/support/licensing/hermes/)
 
 ## Maintenance Tasks
 While setup is simple, we encourage you to familiar yourself with maintenance tasks such as:
