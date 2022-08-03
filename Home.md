@@ -34,8 +34,6 @@ The Adaptor's platform software is [MultiPlug](https://www.multiplug.app/) and i
 * [MultiPlug Wiki](https://github.com/British-Systems/MultiPlug/wiki)
 ### Software Bugs & Roadmap Enhancements
 * [MultiPlug Issues](https://github.com/British-Systems/MultiPlug/issues)
-### Software Licensing
-* [4IR.UK Licensing Portal](https://www.4ir.uk/support/licensing/hermes/)
 
 ## Maintenance Tasks
 While setup is simple, we encourage you to familiar yourself with maintenance tasks such as:
