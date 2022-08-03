@@ -19,8 +19,12 @@ Machine.
 7. **Install the MultiPlug.Ext.Hermes software licence** - _(may not be required)_ Extensions > IPC HERMES 9852 > About > Add Software Licence
 8. **Restart the Adaptor**
 
-## MultiPlug MultiPlug.Ext.Hermes Software Extension
-The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and has it's own [Wiki Page.](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)
+## MultiPlug.Ext.Hermes Software Extension
+The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages
+### Setup & Tutorials
+* [MultiPlug.Ext.Hermes Wiki](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)
+### Software Bugs & Roadmap Enhancements
+* [MultiPlug.Ext.Hermes Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
 
 ## Maintenance Tasks
 While setup is simple, we encourage you to familiar yourself with maintenance tasks such as:
