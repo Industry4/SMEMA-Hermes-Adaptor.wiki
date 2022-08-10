@@ -64,11 +64,18 @@ Recipes are the configurations for the individual MultiPlug Extensions which bui
 ### Operating System
 * [SMEMA Hermes Adaptor Operating System Image](Operating-System-Image)
 
+### MultiPlug ECP
+You can also download and sideload **updates** to the MultiPlug Edge Computing Platform
+
+|  Nuget Package Information                                       |                                                                  |
+| ---------------------------------------------------------------- | ---------------------------------------------------------------- |
+| [MultiPlug.Core](https://www.nuget.org/packages/MultiPlug.Core/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Core/) |
+
 ### Extensions
 You can also download here and sideload the following Extensions
 
-| Extension Nuget                |                                          |
-| ------------------------------ | ---------------------------------------- |
+| Extension Nuget Package Information |                                          |
+| ----------------------------------- | ---------------------------------------- |
 | [MultiPlug.Ext.Hermes](https://www.nuget.org/packages/MultiPlug.Ext.Hermes/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes/) |
 | [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/) |
 | [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config/) |
