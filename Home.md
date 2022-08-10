@@ -28,6 +28,7 @@ Machine.
 **[SMEMA Hermes Adaptor YouTube Channel](https://www.youtube.com/channel/UCKCFFDMeSOTfL5hVzUnTFPg)**
 
 * [Unboxing and Setup](https://www.youtube.com/watch?v=XGyG1Z2MZOE)
+* [Software Updates](https://www.youtube.com/watch?v=rSQmxAHE0kE)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
 
 ## MultiPlug.Ext.Hermes Software Extension
