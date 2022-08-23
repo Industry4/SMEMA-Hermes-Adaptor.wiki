@@ -30,6 +30,9 @@ Machine.
 * [Unboxing and Setup](https://www.youtube.com/watch?v=XGyG1Z2MZOE)
 * [Software Updates](https://www.youtube.com/watch?v=rSQmxAHE0kE)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
+## SMEMA Connections
+
+* [SMEMA RJ12 Dongle Wiring Pin Out](SMEMA-RJ12-Dongle-Wiring-Pin-Out)
 
 ## MultiPlug.Ext.Hermes Software Extension
 The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages:
