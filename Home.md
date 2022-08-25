@@ -7,7 +7,8 @@ Product details can be found at [the-hermes-standard-smema-adaptor.info](https:/
 ## Newsletter and Software Update Notifications
 We will issue notifications of software updates via email newsletter. The original purchaser of the Adaptor will have already been added to our email list for these newsletters, however it's recommended to add yourself if you are other members of the manufacturing team.  
 
-* [Sign up here](http://eepurl.com/h8unBf)
+* [Sign up Here](http://eepurl.com/h8unBf)
+* [Newsletter: 19 August 2022](https://mailchi.mp/e2fa5ee89a9b/smema-hermes-adaptor-software-updates-multiplugexthermes-1010-resent)
 
 ## Quick Start
 A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=XGyG1Z2MZOE) is available to watch and we encourage you to subscribe [to the channel](https://www.youtube.com/channel/UCKCFFDMeSOTfL5hVzUnTFPg) to receive notifications of the latest updates.
