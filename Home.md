@@ -30,6 +30,7 @@ Machine.
 
 * [Unboxing and Setup](https://www.youtube.com/watch?v=XGyG1Z2MZOE)
 * [Software Updates](https://www.youtube.com/watch?v=rSQmxAHE0kE)
+* [Dummy IPC-Hermes-9852 Data Creation](https://www.youtube.com/watch?v=0TOfC8s5gog)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
 ## SMEMA Connections
 
