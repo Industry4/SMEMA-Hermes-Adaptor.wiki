@@ -7,4 +7,7 @@
 | 7                            | 5    | Bad Board Ready  | + | Yellow |
 | 8                            | 6    | Bad Board Ready  | - | Blue   |
 
-_The colour coding is not important and is not an industry standard._
+_The colour coding is not important and is not an industry standard but is used for the cables we supply:_
+
+* [SMEMA Male Dongles](https://www.4ir.uk/products/smema-male-to-rj12-male-dongles/)
+* [SMEMA Female Dongles](https://www.4ir.uk/products/smema-female-to-rj12-male-dongles/)
