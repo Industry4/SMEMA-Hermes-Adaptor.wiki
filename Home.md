@@ -12,7 +12,7 @@ We will issue notifications of software updates via email newsletter. The origin
 * [Newsletter: 19 August 2022](https://mailchi.mp/e2fa5ee89a9b/smema-hermes-adaptor-software-updates-multiplugexthermes-1010-resent)
 
 ## Quick Start
-A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=XGyG1Z2MZOE) is available to watch and we encourage you to subscribe [to the channel](https://www.youtube.com/channel/UCKCFFDMeSOTfL5hVzUnTFPg) to receive notifications of the latest updates.
+A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=XGyG1Z2MZOE) is available to watch and we encourage you to subscribe [to the channel](https://www.youtube.com/@smema-hermes-adaptor) to receive notifications of the latest updates.
 
 The video details:
 1. **Reserve IP Address** - Ask your IT team to Reserve a IP Address based on the MAC Address found on the box. This will give the Adaptor a static IP Address.
