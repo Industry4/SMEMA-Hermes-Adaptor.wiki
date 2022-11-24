@@ -27,7 +27,7 @@ Machine.
 8. **Restart the Adaptor**
 
 ## Videos
-**[SMEMA Hermes Adaptor YouTube Channel](https://www.youtube.com/channel/UCKCFFDMeSOTfL5hVzUnTFPg)**
+**[SMEMA Hermes Adaptor YouTube Channel](https://www.youtube.com/@smema-hermes-adaptor)**
 
 * [Unboxing and Setup](https://www.youtube.com/watch?v=XGyG1Z2MZOE)
 * [Software Updates](https://www.youtube.com/watch?v=rSQmxAHE0kE)
