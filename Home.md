@@ -33,9 +33,14 @@ Machine.
 * [Software Updates](https://www.youtube.com/watch?v=rSQmxAHE0kE)
 * [Dummy IPC-Hermes-9852 Data Creation](https://www.youtube.com/watch?v=0TOfC8s5gog)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
-## SMEMA Connections
 
+## SMEMA Connections
 * [SMEMA RJ12 Dongle Wiring Pin Out](SMEMA-RJ12-Dongle-Wiring-Pin-Out)
+
+## Power Supply
+* USB-C 5V 3A
+* [Mains Input](https://www.4ir.uk/products/smema-adaptor-family-usb-c-power-supply/)
+* [PoE Power Supply](https://www.4ir.uk/products/smema-adaptor-family-poe-power-supply/) - Requires a PoE (Power over Ethernet) Switch
 
 ## MultiPlug.Ext.Hermes Software Extension
 The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's own Support pages:
