@@ -2,6 +2,7 @@ Recipes are the configuration of the Extensions, they can be installed as a coll
 
 ## Quentin (Single Lane)
 * [MultiPlug.Ext.Hermes.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/quentin/MultiPlug.Ext.Hermes.json)
+* [MultiPlug.Ext.Hermes.Config.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/quentin/MultiPlug.Ext.Hermes.Config.json)
 * [MultiPlug.Ext.Network.Sockets.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/quentin/MultiPlug.Ext.Network.Sockets.json)
 * [MultiPlug.Ext.RasPi.GPIO.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/quentin/MultiPlug.Ext.RasPi.GPIO.json)
 * [MultiPlug.Ext.SerialPort.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/quentin/MultiPlug.Ext.SerialPort.json)
