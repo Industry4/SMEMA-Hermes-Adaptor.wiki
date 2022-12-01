@@ -54,8 +54,8 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | Date                          | 25/07/22 | 30/11/22 |
 | Debian (32 Bit) No Desktop    | 11.3     | 11.5     |
 | MultiPlug ECP                 | 2.2.80   | 2.2.81   |
-| SMEMAAdaptor.deb              | 1.0.10   |          |
-| SMEMAHAT.deb                  | 1.0.4    |          |
+| SMEMAAdaptor.deb              | 1.0.11   |          |
+| SMEMAHAT.deb                  | 1.0.5    |          |
 | wiringpi-latest.deb           | 2.52     |          |
 | adaptorsetup.deb              | 1.0.2    |          |
 | MultiPlug.Ext.Recipe.File     | 1.0.14   |          |
