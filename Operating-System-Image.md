@@ -49,7 +49,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 ## Release Notes
 ### What's on the latest image?
 
-| Version                       | 1.0.4    | 1.0.5    |
+| Version                       | [1.0.4](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.5) |
 | ----------------------------- | -------- | -------- |
 | Date                          | 25/07/22 | 30/11/22 |
 | Debian (32 Bit) No Desktop    | 11.3     | 11.5     |
