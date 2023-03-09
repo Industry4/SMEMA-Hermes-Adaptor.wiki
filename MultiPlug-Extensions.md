@@ -11,7 +11,7 @@ Out-the-box and included on the operating system software image will be a set of
 * Access to the hardware I/O of the Adaptor. In most situations this will not need to be changed. For solution engineers only. 
 ### MultiPlug.Ext.RasPi.Config
 * Setting of network host names
-* Setting of the Adaptor IP Address
+* [Setting of the Adaptor IP Address](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-Static-IP-Address)
 * Displays the resources of the Adaptor
 ### MultiPlug.Ext.SerialPort
 * Read and Write to the Adaptor's serial port. Useful for Conveyor integration and Barcode scanning. 
