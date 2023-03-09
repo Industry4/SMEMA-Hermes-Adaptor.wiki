@@ -22,7 +22,7 @@ We will issue notifications of software updates via email newsletter. The origin
 A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=XGyG1Z2MZOE) is available to watch and we encourage you to subscribe [to the channel](https://www.youtube.com/@smema-hermes-adaptor) to receive notifications of the latest updates.
 
 The video details:
-1. **Reserve IP Address** - Ask your IT team to Reserve a IP Address based on the MAC Address found on the box. This will give the Adaptor a static IP Address. To set a Local Static IP (not recommended) see [this tutorial.](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki/Operating-System-Image)
+1. **Reserve IP Address** - Ask your IT team to Reserve a IP Address based on the MAC Address found on the box. This will give the Adaptor a static IP Address. To set a Local Static IP (not recommended) see [this tutorial.](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-Static-IP-Address)
 2. **Install and use the Windows Discovery App** - https://windows.multiplug.app/
 
 3. **Set a Super User Username and Password for MultiPlug** - Don't use sensitive passwords
