@@ -31,7 +31,7 @@ Machine.
 5. **Set the Port Number of the Downstream Hermes Machine.** - Extensions > Network Sockets > [Endpoints] > Setup
 6. **Change the Hermes Machine ID and Lane** - Extensions > IPC HERMES 9852 > [Lane] > Setup > Identification
 7. **Install the MultiPlug.Ext.Hermes software licence** - _(may not be required)_ Extensions > IPC HERMES 9852 > About > Add Software Licence
-8. **Restart the Adaptor**
+8. **Restart the Adaptor** - Hold the power button for 2 seconds until it beeps once
 
 ## Videos
 **[SMEMA Hermes Adaptor YouTube Channel](https://www.youtube.com/@smema-hermes-adaptor)**
