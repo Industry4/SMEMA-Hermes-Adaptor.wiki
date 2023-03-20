@@ -13,4 +13,5 @@ _The colour coding is not important and is not an industry standard but is used 
 * [SMEMA Female Dongles](https://www.4ir.uk/products/smema-female-to-rj12-male-dongles/)
 
 ### SMEMA Schematic of RJ12 Socket
-![SMEMA-HAT-Schematic](https://user-images.githubusercontent.com/14904422/226373202-2e1c69fb-000f-44d9-9f2c-2bb6b6c6dab3.png)
+![SMEMA-HAT-Schematic](https://user-images.githubusercontent.com/14904422/226375939-d0d78dd8-9175-4b6c-80af-5df4c80791bb.png)
+
