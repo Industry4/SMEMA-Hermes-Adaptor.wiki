@@ -39,6 +39,9 @@ Machine.
 * [Unboxing and Setup](https://www.youtube.com/watch?v=XGyG1Z2MZOE)
 * [Software Updates](https://www.youtube.com/watch?v=rSQmxAHE0kE)
 * [Dummy IPC-Hermes-9852 Data Creation](https://www.youtube.com/watch?v=0TOfC8s5gog)
+* [Using Barcode Readers](https://www.youtube.com/watch?v=rp2wOcEeGMQ)
+* [Importing IPC-Hermes-9852 data via Files](https://www.youtube.com/watch?v=xv27JUbjiSQ)
+* [IPC-Hermes-9852 Supervisory System Connection](https://www.youtube.com/watch?v=2EfqQJldHMo)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
 
 ## SMEMA Connections
