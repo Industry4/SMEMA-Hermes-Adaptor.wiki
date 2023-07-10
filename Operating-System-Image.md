@@ -49,25 +49,26 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 ## Release Notes
 ### What's on the latest image?
 
-| Version                       | [1.0.4](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.5) |
-| ----------------------------- | -------- | -------- |
-| Date                          | 25/07/22 | 30/11/22 |
-| Debian (32 Bit) No Desktop    | 11.3     | 11.5     |
-| MultiPlug ECP                 | 2.2.80   | 2.2.81   |
-| SMEMAAdaptor.deb              | 1.0.11   |          |
-| SMEMAHAT.deb                  | 1.0.5    |          |
-| wiringpi-latest.deb           | 2.52     |          |
-| adaptorsetup.deb              | 1.0.2    |          |
-| MultiPlug.Ext.Recipe.File     | 1.0.14   |          |
-| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |          |
-| MultiPlug.Ext.SerialPort      | 1.0.1    | 1.0.3    |
-| MultiPlug.Ext.RasPi.Config    | 1.0.12   |          |
-| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.16   |
-| MultiPlug.Ext.MPLib           | 1.0.8    |          |
-| MultiPlug.Ext.Hermes          | 1.0.8    | 1.0.14   |
-| MultiPlug.Ext.Hermes.Config   |          | 1.0.1    |
-| MultiPlug.Ext.Network.Sockets | 1.0.10   | 1.0.12   |
-| MultiPlug.Ext.Nuget           | 1.0.4    |          |
-| MultiPlug.Ext.HostAPd.Config  | 1.0.0    |          |
+| Version                       | [1.0.4](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.5) | [1.0.6](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.6) |
+| ----------------------------- | -------- | -------- | -------- |
+| Date                          | 25/07/22 | 30/11/22 | 10/07/23 |
+| Debian (32 Bit) No Desktop    | 11.3     | 11.5     | 11.7     |
+| MultiPlug ECP                 | 2.2.80   | 2.2.81   |          |
+| SMEMAAdaptor.deb              | 1.0.11   |          |          |
+| SMEMAHAT.deb                  | 1.0.5    |          |          |
+| wiringpi-latest.deb           | 2.52     |          |          |
+| adaptorsetup.deb              | 1.0.2    |          |          |
+| MultiPlug.Ext.Recipe.File     | 1.0.14   |          |          |
+| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |          |          |
+| MultiPlug.Ext.SerialPort      | 1.0.1    | 1.0.3    | 1.0.4    |
+| MultiPlug.Ext.RasPi.Config    | 1.0.12   |          |          |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.16   |          |
+| MultiPlug.Ext.MPLib           | 1.0.8    |          | 1.0.9    |
+| MultiPlug.Ext.Hermes          | 1.0.8    | 1.0.14   | 1.0.19   |
+| MultiPlug.Ext.Hermes.Config   |          | 1.0.1    | 1.0.2    |
+| MultiPlug.Ext.Network.Sockets | 1.0.10   | 1.0.12   |          |
+| MultiPlug.Ext.Nuget           | 1.0.4    |          | 1.0.5    |
+| MultiPlug.Ext.HostAPd.Config  | 1.0.0    |          |          |
+| MultiPlug.Ext.FileImporter    |          |          | 1.0.2    |
 
 
