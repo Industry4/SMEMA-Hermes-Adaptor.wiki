@@ -109,6 +109,7 @@ You can also download here and sideload the following Extensions
 | [MultiPlug.Ext.SerialPort](https://www.nuget.org/packages/MultiPlug.Ext.SerialPort/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) |
 | [MultiPlug.Ext.Network.Sockets](https://www.nuget.org/packages/MultiPlug.Ext.Network.Sockets/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.Sockets/) |
 | [MultiPlug.Ext.Hermes.Config](https://www.nuget.org/packages/MultiPlug.Ext.Hermes.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes.Config/) |
+| [MultiPlug.Ext.FileImporter](https://www.nuget.org/packages/MultiPlug.Ext.FileImporter/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.FileImporter/) |
 
 ### Productivity Apps
 MultiPlug Network discovery Apps:
