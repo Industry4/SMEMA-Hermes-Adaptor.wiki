@@ -46,6 +46,9 @@ Machine.
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
 
 ## SMEMA Connections
+![SMEMA-Warning-Web](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/8e4b5efc-2b4f-41c2-ad62-f8b466480811)
+
+
 * [SMEMA RJ12 Dongle Wiring Pin Out](SMEMA-RJ12-Dongle-Wiring-Pin-Out)
 
 ## Power Supply
