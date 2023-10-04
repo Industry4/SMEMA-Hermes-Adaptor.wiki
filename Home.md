@@ -43,6 +43,11 @@ Machine.
 * [Using Barcode Readers](https://www.youtube.com/watch?v=rp2wOcEeGMQ)
 * [Importing IPC-Hermes-9852 data via Files](https://www.youtube.com/watch?v=xv27JUbjiSQ)
 * [IPC-Hermes-9852 Supervisory System Connection](https://www.youtube.com/watch?v=2EfqQJldHMo)
+* [IPC-Hermes-9852 Data Validation](https://www.youtube.com/watch?v=yMGi6DfeNEA)
+* [Merging and Adding Hermes Data](https://www.youtube.com/watch?v=1_xGdDKjems)
+* [SMT Product Recipe Changeover](https://www.youtube.com/watch?v=d2MaOTMSlO8)
+* [Downloading Production Data as a File](https://www.youtube.com/watch?v=S-mRU6tPw-k)
+* [Using MultiPlug Hermes Events](https://www.youtube.com/watch?v=rGgOtl16zEc)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
 
 ## SMEMA Connections
