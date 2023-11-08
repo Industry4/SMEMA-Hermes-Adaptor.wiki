@@ -14,6 +14,7 @@ The software that runs on this Adaptor has [it's own Wiki page](https://github.c
 We will issue notifications of software updates via email newsletter. The original purchaser of the Adaptor will have already been added to our email list for these newsletters, however it's recommended to add yourself if you are other members of the manufacturing team.  
 
 * [Sign up Here](http://eepurl.com/h8unBf)
+* [Newsletter: 08 November 2023](https://mailchi.mp/7e51045ef928/multiplug-ext-hermes-22)
 * [Newsletter: 13 July 2023](https://mailchi.mp/bac6a4bf7c6f/multiplug-ext-hermes-19)
 * [Newsletter: 1 December 2022](https://mailchi.mp/36fd4aafd637/multiplug-ext-hermes-1-0-14)
 * [Newsletter: 29 September 2022](https://mailchi.mp/6aa3bb5ec976/multiplug-ext-hermes-1-0-11)
