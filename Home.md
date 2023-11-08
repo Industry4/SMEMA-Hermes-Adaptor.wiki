@@ -48,6 +48,7 @@ Machine.
 * [SMT Product Recipe Changeover](https://www.youtube.com/watch?v=d2MaOTMSlO8)
 * [Downloading Production Data as a File](https://www.youtube.com/watch?v=S-mRU6tPw-k)
 * [Using MultiPlug Hermes Events](https://www.youtube.com/watch?v=rGgOtl16zEc)
+* [IPC-Hermes-9852 Commands](https://www.youtube.com/watch?v=b_4Hbly44h8)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
 
 ## SMEMA Connections
