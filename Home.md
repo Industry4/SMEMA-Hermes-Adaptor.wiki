@@ -71,6 +71,9 @@ The Adaptor's main MultiPlug extension is MultiPlug.Ext.Hermes and it has it's o
 * [MultiPlug.Ext.Hermes Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
 ### Software Licensing
 * [4IR.UK Licensing Portal](https://www.4ir.uk/support/licensing/hermes/)
+1. You will need the **License key**, which can be found as the UUID on the page {IP Address}**/extensions/multiplug.ext.raspi.config/hat/**
+2. and the **Device ID** which can be found on the page  {IP Address}**/extensions/multiplug.ext.hermes/about/** or just click the link 'Get a License via a software reseller' on that page.
+
 
 ## MultiPlug Edge Computing Platform
 The Adaptor's platform software is [MultiPlug](https://www.multiplug.app/) and it has it's own Support pages:
