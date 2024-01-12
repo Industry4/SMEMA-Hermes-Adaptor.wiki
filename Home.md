@@ -32,7 +32,7 @@ The video details:
 5. **Set the Port Number of the Downstream Hermes Machine.** - `/extensions/multiplug.ext.network.sockets/`
 ![image](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/8b046322-785b-452d-a8de-1d1fc195723a)
 
-6. **Change the Hermes Machine ID and Lane** - `/extensions/multiplug.ext.hermes/lane/setup/?id=lan1`
+6. **Change the Hermes Machine ID and Lane** - (Optional) `/extensions/multiplug.ext.hermes/lane/setup/?id=lan1`
 
 ![image](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/dba8eb5c-1980-4c1e-87ba-60d447384677)
 
