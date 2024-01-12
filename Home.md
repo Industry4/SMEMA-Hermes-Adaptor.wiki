@@ -27,7 +27,7 @@ The video details:
 1. **Reserve IP Address** - Ask your IT team to Reserve a IP Address based on the MAC Address found on the box. This will give the Adaptor a static IP Address. To set a Local Static IP (not recommended) see [this tutorial.](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-Static-IP-Address)
 2. **Install and use the Windows Discovery App** - https://windows.multiplug.app/
 3. **Set a Super User Username and Password for MultiPlug** - Don't use sensitive passwords
-4. **Set the IP Address and Port Number of the Upstream Hermes** - `/extensions/multiplug.ext.network.sockets/`
+4. **Set the IP Address and Port Number of the Upstream Hermes Machine.** - `/extensions/multiplug.ext.network.sockets/`
 ![image](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/063ae2f3-8131-4328-9d12-8b69da277e25)
 5. **Set the Port Number of the Downstream Hermes Machine.** - `/extensions/multiplug.ext.network.sockets/`
 ![image](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/8b046322-785b-452d-a8de-1d1fc195723a)
