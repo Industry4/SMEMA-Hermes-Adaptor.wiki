@@ -26,14 +26,21 @@ A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=XGyG1Z2MZ
 The video details:
 1. **Reserve IP Address** - Ask your IT team to Reserve a IP Address based on the MAC Address found on the box. This will give the Adaptor a static IP Address. To set a Local Static IP (not recommended) see [this tutorial.](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-Static-IP-Address)
 2. **Install and use the Windows Discovery App** - https://windows.multiplug.app/
-
 3. **Set a Super User Username and Password for MultiPlug** - Don't use sensitive passwords
-4. **Set the IP Address and Port Number of the Upstream Hermes** - Extensions > Network Sockets > [Client] > Setup
-Machine.
-5. **Set the Port Number of the Downstream Hermes Machine.** - Extensions > Network Sockets > [Endpoints] > Setup
-6. **Change the Hermes Machine ID and Lane** - Extensions > IPC HERMES 9852 > [Lane] > Setup > Identification
-7. **Install the MultiPlug.Ext.Hermes software licence** - _(may not be required)_ Extensions > IPC HERMES 9852 > About > Add Software Licence
-8. **Restart the Adaptor** - Hold the power button for 2 seconds until it beeps once
+4. **Set the IP Address and Port Number of the Upstream Hermes** - `/extensions/multiplug.ext.network.sockets/`
+![image](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/063ae2f3-8131-4328-9d12-8b69da277e25)
+5. **Set the Port Number of the Downstream Hermes Machine.** - `/extensions/multiplug.ext.network.sockets/`
+![image](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/8b046322-785b-452d-a8de-1d1fc195723a)
+
+6. **Change the Hermes Machine ID and Lane** - `/extensions/multiplug.ext.hermes/lane/setup/?id=lan1`
+
+![image](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/dba8eb5c-1980-4c1e-87ba-60d447384677)
+
+7. **Install the MultiPlug.Ext.Hermes software licence** - _(may not be required)_ `/extensions/multiplug.ext.hermes/about/` [See below](#software-licensing)
+8. **Restart the Adaptor** - `/apps/MultiPlug.Ext.Hermes/IPC-HERMES-9852-Gateway/`
+
+![image](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/204fb29d-efd7-4e3b-91a0-8c15a1f03c3e)
+
 
 ## Videos
 **[SMEMA Hermes Adaptor YouTube Channel](https://www.youtube.com/@smema-hermes-adaptor)**
