@@ -42,7 +42,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
-| [smemahermesadaptor-1-0-6.img.gz](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/download/1.0.6/smemahermesadaptor-1-0-6.img.gz) | 1.0.6 | 10/07/23 | 1.15GB | 02aeedbff95f6f26c6fc9d411e5adb631d1a0950462e7fd64c4b2835c870cc05 |
+| [smemahermesadaptor-1-0-6.img.gz](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/download/1.0.7/smemahermesadaptor-1-0-7.img.gz) | 1.0.7 | 19/01/24 | 1.35GB | 62e6e19fb914a2382bf96e1bfd4cdf5a0fa4602864381f29a254333903c03466 |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](https://github.com/Industry4/SMEMA-Adaptor-Imager/wiki), that was created above.
 
@@ -51,7 +51,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Version                       | [1.0.4](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.5) | [1.0.6](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.6) | [1.0.7](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.7) |
 | ----------------------------- | -------- | -------- | -------- | ---------|
-| Date                          | 25/07/22 | 30/11/22 | 10/07/23 | 15/01/24 |
+| Date                          | 25/07/22 | 30/11/22 | 10/07/23 | 19/01/24 |
 | Debian (32 Bit) No Desktop    | 11.3     | 11.5     | 11.7     | 11.8     |
 | MultiPlug ECP                 | 2.2.80   | 2.2.81   |          |          |
 | SMEMAAdaptor.deb              | 1.0.11   |          |          |          |
