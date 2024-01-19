@@ -42,7 +42,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
-| [smemahermesadaptor-1-0-6.img.gz](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/download/1.0.7/smemahermesadaptor-1-0-7.img.gz) | 1.0.7 | 19/01/24 | 1.35GB | 62e6e19fb914a2382bf96e1bfd4cdf5a0fa4602864381f29a254333903c03466 |
+| [smemahermesadaptor-1-0-7.img.gz](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/download/1.0.7/smemahermesadaptor-1-0-7.img.gz) | 1.0.7 | 19/01/24 | 1.35GB | 62e6e19fb914a2382bf96e1bfd4cdf5a0fa4602864381f29a254333903c03466 |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](https://github.com/Industry4/SMEMA-Adaptor-Imager/wiki), that was created above.
 
