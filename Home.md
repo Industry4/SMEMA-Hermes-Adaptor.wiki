@@ -57,8 +57,11 @@ The video details:
 * [Downloading Production Data as a File](https://www.youtube.com/watch?v=S-mRU6tPw-k)
 * [Using MultiPlug Hermes Events](https://www.youtube.com/watch?v=rGgOtl16zEc)
 * [IPC-Hermes-9852 Commands](https://www.youtube.com/watch?v=b_4Hbly44h8)
-* [SMEMA Adaptor Family Hardware Maintenance](https://www.youtube.com/watch?v=iKxkLiZsn-4)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
+
+**[SMEMA Adaptor Family YouTube Channel](https://www.youtube.com/@smema-adaptor-family)**
+
+* [SMEMA Adaptor Family Hardware Maintenance](https://www.youtube.com/watch?v=iKxkLiZsn-4)
 
 ## SMEMA Connections
 ![SMEMA-Warning-Web](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/8e4b5efc-2b4f-41c2-ad62-f8b466480811)
