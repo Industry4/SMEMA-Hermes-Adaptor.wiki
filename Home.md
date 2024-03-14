@@ -4,9 +4,10 @@ Product details can be found at [the-hermes-standard-smema-adaptor.info](https:/
   <img src="https://user-images.githubusercontent.com/14904422/204606799-0099bd32-698d-4c82-855b-a71765e921e6.jpg" />
 </p>
 
+## Software Wiki
 The software that runs on this Adaptor has [it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki). This software can run on other devices including directly on other [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) speeding up IPC-Hermes-9852 upgrades. 
 
-## SMEMA Hermes Adaptor
+## Datasheets
 * Quentin - SMT Single Lane - [Datasheet](https://www.the-hermes-standard-smema-adaptor.info/datasheets/SMEMA-Hermes-Adaptor-Mk3SL45-Datasheet.pdf)
 * Austin - SMT Dual Single Lane
 
