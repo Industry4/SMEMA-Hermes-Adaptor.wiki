@@ -5,7 +5,9 @@ Product details can be found at [the-hermes-standard-smema-adaptor.info](https:/
 </p>
 
 ## Software Wiki
-The software that runs on this Adaptor has [it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki). This software can run on other devices including directly on other [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) speeding up IPC-Hermes-9852 upgrades. 
+The software that runs on this Adaptor has [it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki) and software related tutorials will be populated there. 
+
+This software can run on other devices including directly on other [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) speeding up IPC-Hermes-9852 upgrades. 
 * [List of **Open** Software Enhancements and Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
 * [List of Completed in 1.0.23](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/16?closed=1)
 * [List of Completed in 1.0.22](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/15?closed=1)
