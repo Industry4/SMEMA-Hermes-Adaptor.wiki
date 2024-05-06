@@ -16,5 +16,6 @@ Recipes are the configuration of the Extensions, they can be installed as a coll
 ## Austin (Dual Lane)
 * [AllRecipes.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/austin/AllRecipes.json)
 * [MultiPlug.Ext.Hermes.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/austin/MultiPlug.Ext.Hermes.json)
+* [MultiPlug.Ext.Network.Sockets.json](https://www.the-hermes-standard-smema-adaptor.info/recipes/austin/MultiPlug.Ext.Network.Sockets.json)
 
 **_Right click and use Save link as_**
