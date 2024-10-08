@@ -1,3 +1,7 @@
 * **[Software Wiki](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki)**
 * **[Datasheet](https://www.the-hermes-standard-smema-adaptor.info/datasheets/SMEMA-Hermes-Adaptor-Mk3SL45-Datasheet.pdf)**
 * **[Newsletter and Software Updates](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki#newsletter-and-software-update-notifications)**
+* **[Quick Start](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki#quick-start)**
+* **[Videos](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki#videos)**
+* **[Factory Recipes (Settings)](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki#recipes)**
+* **[Software Downloads](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki#downloads)**
