@@ -6,3 +6,4 @@
 * **[Videos](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki#videos)**
 * **[Factory Recipes (Settings)](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki#recipes)**
 * **[Software Downloads](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki#downloads)**
+* **[The Hermes Standard 1.6](https://www.the-hermes-standard.info/wp-content/uploads/IPC-HERMES-9852-Version-1.6-HERMES-SITE.pdf)**
