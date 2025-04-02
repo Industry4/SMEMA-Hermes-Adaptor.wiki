@@ -147,6 +147,9 @@ You can also download here and sideload the following Extensions
 | [MultiPlug.Ext.HostAPd.Config](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.HostAPd.Config/) |
 | [MultiPlug.Ext.FileImporter](https://www.nuget.org/packages/MultiPlug.Ext.FileImporter/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.FileImporter/) |
 
+#### Are my Extensions up to date?
+[updates.multiplug.app](https://updates.multiplug.app/) allows you to upload your Recipe File (you can download from MultiPlug from **/extensions/multiplug.ext.recipe.file/**) and it will tell you which MultiPlug Extensions have new versions available to download. These can then be sideloaded in the normal way using **/settings/update/**.
+
 ### Productivity Apps
 MultiPlug Network discovery Apps:
 
