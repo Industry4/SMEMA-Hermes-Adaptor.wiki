@@ -49,27 +49,27 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 ## Release Notes
 ### What's on the latest image?
 
-| Version                       | [1.0.4](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.5) | [1.0.6](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.6) | [1.0.7](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.7) |
-| ----------------------------- | -------- | -------- | -------- | ---------|
-| Date                          | 25/07/22 | 30/11/22 | 10/07/23 | 19/01/24 |
-| Debian (32 Bit) No Desktop    | 11.3     | 11.5     | 11.7     | 11.8     |
-| MultiPlug ECP                 | 2.2.80   | 2.2.81   |          |          |
-| SMEMAAdaptor.deb              | 1.0.11   |          |          |          |
-| SMEMAHAT.deb                  | 1.0.5    |          |          |          |
-| wiringpi-latest.deb           | 2.52     |          |          |          |
-| adaptorsetup.deb              | 1.0.2    |          |          |          |
-| MultiPlug.Ext.Recipe.File     | 1.0.14   |          |          |          |
-| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |          |          |          |
-| MultiPlug.Ext.SerialPort      | 1.0.1    | 1.0.3    | 1.0.4    | 1.0.6    |
-| MultiPlug.Ext.RasPi.Config    | 1.0.12   |          |          | 1.0.15   |
-| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.16   |          |          |
-| MultiPlug.Ext.MPLib           | 1.0.8    |          | 1.0.9    |          |
-| MultiPlug.Ext.Hermes          | 1.0.8    | 1.0.14   | 1.0.19   | 1.0.22   |
-| MultiPlug.Ext.Hermes.Config   |          | 1.0.1    | 1.0.2    |          |
-| MultiPlug.Ext.Network.Sockets | 1.0.10   | 1.0.12   | 1.0.13   |          |
-| MultiPlug.Ext.Nuget           | 1.0.4    |          | 1.0.5    |          |
-| MultiPlug.Ext.HostAPd.Config  | 1.0.0    |          |          |          |
-| MultiPlug.Ext.FileImporter    |          |          | 1.0.2    |          |
-| MultiPlug.Ext.4IR.SOS         |          |          |          | 1.0.2    |
+| Version                       | [1.0.4](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.5) | [1.0.6](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.6) | [1.0.7](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.7) | 1.0.8 |
+| ----------------------------- | -------- | -------- | -------- | -------- | -------- | 
+| Date                          | 25/07/22 | 30/11/22 | 10/07/23 | 19/01/24 | 03/04/25 |
+| Debian (32 Bit) No Desktop    | 11.3     | 11.5     | 11.7     | 11.8     | 11.11    |
+| MultiPlug ECP                 | 2.2.80   | 2.2.81   |          |          | 2.2.82   |
+| SMEMAAdaptor.deb              | 1.0.11   |          |          |          |          |
+| SMEMAHAT.deb                  | 1.0.5    |          |          |          |          |
+| wiringpi-latest.deb           | 2.52     |          |          |          |          |
+| adaptorsetup.deb              | 1.0.2    |          |          |          |          |
+| MultiPlug.Ext.Recipe.File     | 1.0.14   |          |          |          | 1.0.16   |
+| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |          |          |          | 1.0.30   |
+| MultiPlug.Ext.SerialPort      | 1.0.1    | 1.0.3    | 1.0.4    | 1.0.6    | 1.0.7    |
+| MultiPlug.Ext.RasPi.Config    | 1.0.12   |          |          | 1.0.15   | 1.0.18   |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.16   |          |          | 1.0.17.1 |
+| MultiPlug.Ext.MPLib           | 1.0.8    |          | 1.0.9    |          |          |
+| MultiPlug.Ext.Hermes          | 1.0.8    | 1.0.14   | 1.0.19   | 1.0.22   | 1.0.25   |
+| MultiPlug.Ext.Hermes.Config   |          | 1.0.1    | 1.0.2    |          | 1.0.2    |
+| MultiPlug.Ext.Network.Sockets | 1.0.10   | 1.0.12   | 1.0.13   |          |          |
+| MultiPlug.Ext.Nuget           | 1.0.4    |          | 1.0.5    |          | 1.0.6    |
+| MultiPlug.Ext.HostAPd.Config  | 1.0.0    |          |          |          |          |
+| MultiPlug.Ext.FileImporter    |          |          | 1.0.2    |          |          |
+| MultiPlug.Ext.4IR.SOS         |          |          |          | 1.0.2    | 1.0.3    |
 
 
