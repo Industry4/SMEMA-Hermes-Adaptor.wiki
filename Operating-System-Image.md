@@ -65,7 +65,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.16   |          |          | 1.0.17.1 |
 | MultiPlug.Ext.MPLib           | 1.0.8    |          | 1.0.9    |          |          |
 | MultiPlug.Ext.Hermes          | 1.0.8    | 1.0.14   | 1.0.19   | 1.0.22   | 1.0.26   |
-| MultiPlug.Ext.Hermes.Config   |          | 1.0.1    | 1.0.2    |          | 1.0.2    |
+| MultiPlug.Ext.Hermes.Config   |          | 1.0.1    | 1.0.2    |          |          |
 | MultiPlug.Ext.Network.Sockets | 1.0.10   | 1.0.12   | 1.0.13   |          |          |
 | MultiPlug.Ext.Nuget           | 1.0.4    |          | 1.0.5    |          | 1.0.6    |
 | MultiPlug.Ext.HostAPd.Config  | 1.0.0    |          |          |          |          |
