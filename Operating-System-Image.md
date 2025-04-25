@@ -51,7 +51,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Version                       | [1.0.4](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.5) | [1.0.6](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.6) | [1.0.7](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.7) | [1.0.8](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.8) |
 | ----------------------------- | -------- | -------- | -------- | -------- | -------- | 
-| Date                          | 25/07/22 | 30/11/22 | 10/07/23 | 19/01/24 | 10/05/25 |
+| Date                          | 25/07/22 | 30/11/22 | 10/07/23 | 19/01/24 | 10/04/25 |
 | Debian (32 Bit) No Desktop    | 11.3     | 11.5     | 11.7     | 11.8     | 11.11    |
 | MultiPlug ECP                 | 2.2.80   | 2.2.81   |          |          | 2.2.82   |
 | SMEMAAdaptor.deb              | 1.0.11   |          |          |          |          |
