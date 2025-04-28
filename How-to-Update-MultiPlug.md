@@ -1,0 +1,14 @@
+### Upgrading to MultiPlug 2.2.82
+
+* Download https://github.com/British-Systems/MultiPlug/releases/download/2.2.82/MultiPlug.Core.nupkg
+* Download https://github.com/British-Systems/MultiPlug.Ext.Thm.Default2016/releases/download/1.0.30/MultiPlug.Ext.Thm.Default2016.1.0.30.nupkg
+*  Navigate to **/settings/update/**
+
+![image](https://github.com/user-attachments/assets/abe33c89-5d90-4f2f-97ff-9dbd9982fc93)
+
+![image](https://github.com/user-attachments/assets/ebe8c2b8-b981-4c2f-b544-e1f07be05a41)
+
+* Navigate to **/settings/**
+* Click **System Restart**
+
+![image](https://github.com/user-attachments/assets/8deac0be-7aa2-4255-b113-bd64086c607a)
