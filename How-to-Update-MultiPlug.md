@@ -7,13 +7,13 @@
 
 ![image](https://github.com/user-attachments/assets/abe33c89-5d90-4f2f-97ff-9dbd9982fc93)
 
-* **Choose file** MultiPlug.Core.nupkg
-* **Click** Sideload
+* Choose file **MultiPlug.Core.nupkg**
+* Click **Sideload**
 
 ![image](https://github.com/user-attachments/assets/ebe8c2b8-b981-4c2f-b544-e1f07be05a41)
 
-* **Choose file** MultiPlug.Ext.Thm.Default2016.1.0.30.nupkg
-* **Click** Sideload
+* Choose file **MultiPlug.Ext.Thm.Default2016.1.0.30.nupkg**
+* Click **Sideload**
 
 ![image](https://github.com/user-attachments/assets/1d2733e5-f123-4735-b4cf-003361c99cdb)
 
