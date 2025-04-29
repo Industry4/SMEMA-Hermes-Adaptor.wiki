@@ -156,6 +156,10 @@ You can also download here and sideload the following Extensions
 | [MultiPlug.Ext.Hermes.Config](https://www.nuget.org/packages/MultiPlug.Ext.Hermes.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Hermes.Config/) |
 | [MultiPlug.Ext.HostAPd.Config](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.HostAPd.Config/) |
 | [MultiPlug.Ext.FileImporter](https://www.nuget.org/packages/MultiPlug.Ext.FileImporter/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.FileImporter/) |
+| [MultiPlug.Ext.Recipe.File](https://www.nuget.org/packages/MultiPlug.Ext.Recipe.File/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Recipe.File/) |
+| [MultiPlug.Ext.Nuget](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Nuget/) |
+| [MultiPlug.Ext.4IR.SOS](https://www.nuget.org/packages/MultiPlug.Ext.4IR.SOS/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.4IR.SOS/) |
+| [MultiPlug.Ext.Thm.Default2016](https://www.nuget.org/packages/MultiPlug.Ext.Thm.Default2016/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Thm.Default2016/) |
 
 #### Are my Extensions up to date?
 [updates.multiplug.app](https://updates.multiplug.app/) allows you to upload your Recipe File and it will tell you which MultiPlug Extensions have new versions available to download. These can then be sideloaded in the normal way using **/settings/update/**.
