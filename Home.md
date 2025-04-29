@@ -75,6 +75,10 @@ The video details:
 * [SMEMA Adaptor Family Hardware Maintenance](https://www.youtube.com/watch?v=iKxkLiZsn-4)
 * [Upgrading to MultPlug 2.2.82](https://www.youtube.com/watch?v=n3Sr2vnmQS8)
 
+## How Tos
+* [How to Wipe all Settings (Recipes) and Load Factory Defaults](How-to-Wipe-all-Settings-(Recipes)-and-Load-Factory-Defaults)
+* [How to Update MultiPlug](How-to-Update-MultiPlug)
+
 ## SMEMA Connections
 ![SMEMA-Warning-Web](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/8e4b5efc-2b4f-41c2-ad62-f8b466480811)
 
