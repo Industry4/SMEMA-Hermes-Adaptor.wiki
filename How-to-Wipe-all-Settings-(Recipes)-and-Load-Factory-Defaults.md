@@ -8,7 +8,11 @@
 
 ![image](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/assets/14904422/725d1390-9053-4145-a8f4-1651829d2c95)
 
-5. Download **AllRecipes.json** from [this page](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki/MultiPlug-Recipes)
+4b. OR use the Power Icon and Click **Restart Device**
+
+![image](https://github.com/user-attachments/assets/fd513e24-c3da-4297-9e99-3375c39f0bf5)
+
+5. Download **AllRecipes.json** from [this page](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/wiki/MultiPlug-Recipes)
 6. Navigate to `/extensions/multiplug.ext.recipe.file/sideload/` on the Adaptor
 7. Choose the file, **AllRecipes.json** and Click **Sideload**
 
@@ -23,3 +27,8 @@
 11. Click **System Restart**
 
 ![image](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/assets/14904422/725d1390-9053-4145-a8f4-1651829d2c95)
+
+11b. OR use the Power Icon and Click **Restart Device**
+
+![image](https://github.com/user-attachments/assets/fd513e24-c3da-4297-9e99-3375c39f0bf5)
+
