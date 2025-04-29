@@ -73,6 +73,7 @@ The video details:
 **[SMEMA Adaptor Family YouTube Channel](https://www.youtube.com/@smema-adaptor-family)**
 
 * [SMEMA Adaptor Family Hardware Maintenance](https://www.youtube.com/watch?v=iKxkLiZsn-4)
+* [Upgrading to MultPlug 2.2.82](https://www.youtube.com/watch?v=n3Sr2vnmQS8)
 
 ## SMEMA Connections
 ![SMEMA-Warning-Web](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/8e4b5efc-2b4f-41c2-ad62-f8b466480811)
