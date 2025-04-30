@@ -25,6 +25,7 @@ This software can run on other devices including directly on other [OEM manufact
 We will issue notifications of software updates via email newsletter. The original purchaser of the Adaptor will have already been added to our email list for these newsletters, however it's recommended to add yourself if you are other members of the manufacturing team.  
 
 * **[Sign up Here](http://eepurl.com/h8unBf)**
+* [Newsletter: 30 April 2025](https://mailchi.mp/39cd3402843a/multiplug-ext-hermes-26)
 * [Newsletter: 08 November 2023](https://mailchi.mp/7e51045ef928/multiplug-ext-hermes-22)
 * [Newsletter: 13 July 2023](https://mailchi.mp/bac6a4bf7c6f/multiplug-ext-hermes-19)
 * [Newsletter: 1 December 2022](https://mailchi.mp/36fd4aafd637/multiplug-ext-hermes-1-0-14)
