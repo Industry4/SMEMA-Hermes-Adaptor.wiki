@@ -5,7 +5,7 @@ Product details can be found at [the-hermes-standard-smema-adaptor.info](https:/
 </p>
 
 ## Software Wiki
-The software that runs on this Adaptor has [it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki) and software related tutorials will be populated there. 
+The software that runs on this Adaptor has [it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.Hermes/wiki) and software related tutorials will be populated there. Also see: [The Hermes Standard OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU).
 
 This software can run on other devices including directly on other [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) speeding up IPC-Hermes-9852 upgrades. 
 * [List of **Open** Software Enhancements and Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
@@ -71,6 +71,11 @@ The video details:
 * [Downloading Production Data as a File](https://www.youtube.com/watch?v=S-mRU6tPw-k)
 * [Using MultiPlug Hermes Events](https://www.youtube.com/watch?v=rGgOtl16zEc)
 * [IPC-Hermes-9852 Commands](https://www.youtube.com/watch?v=b_4Hbly44h8)
+* [Programmable Events for Signal Towers](https://www.youtube.com/watch?v=Yvh61pWa_wY)
+* [SMT Inspection Stations](https://www.youtube.com/watch?v=rM60g3qIzIc)
+* [Moving Data between SMEMA Hermes](Adaptors https://www.youtube.com/watch?v=prRoBOfIhBg)
+* [Checking for Software Updates](https://www.youtube.com/watch?v=3ZwGhbYU-vA)
+* [The Hermes Standard OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
 
 **[SMEMA Adaptor Family YouTube Channel](https://www.youtube.com/@smema-adaptor-family)**
