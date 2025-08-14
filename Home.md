@@ -73,7 +73,7 @@ The video details:
 * [IPC-Hermes-9852 Commands](https://www.youtube.com/watch?v=b_4Hbly44h8)
 * [Programmable Events for Signal Towers](https://www.youtube.com/watch?v=Yvh61pWa_wY)
 * [SMT Inspection Stations](https://www.youtube.com/watch?v=rM60g3qIzIc)
-* [Moving Data between SMEMA Hermes](Adaptors https://www.youtube.com/watch?v=prRoBOfIhBg)
+* [Moving Data between SMEMA Hermes Adaptors](https://www.youtube.com/watch?v=prRoBOfIhBg)
 * [Checking for Software Updates](https://www.youtube.com/watch?v=3ZwGhbYU-vA)
 * [The Hermes Standard OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
 * [Split Barcodes to the Hermes Standard](https://www.youtube.com/watch?v=utqNHajQlZw)
