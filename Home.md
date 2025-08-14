@@ -76,6 +76,7 @@ The video details:
 * [Moving Data between SMEMA Hermes](Adaptors https://www.youtube.com/watch?v=prRoBOfIhBg)
 * [Checking for Software Updates](https://www.youtube.com/watch?v=3ZwGhbYU-vA)
 * [The Hermes Standard OEM Integration Options](https://www.youtube.com/watch?v=M-qtlJRsTUU)
+* [Split Barcodes to the Hermes Standard](https://www.youtube.com/watch?v=utqNHajQlZw)
 * [Product Launch Live Stream during Productronica 2021](https://www.youtube.com/watch?v=jpe8JdGhGuk)
 
 **[SMEMA Adaptor Family YouTube Channel](https://www.youtube.com/@smema-adaptor-family)**
