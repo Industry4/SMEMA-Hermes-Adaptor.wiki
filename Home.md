@@ -9,6 +9,7 @@ The software that runs on this Adaptor has [it's own Wiki page](https://github.c
 
 This software can run on other devices including directly on other [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) speeding up IPC-Hermes-9852 upgrades. 
 * [List of **Open** Software Enhancements and Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
+* [List of Completed in 1.0.29](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/22?closed=1)
 * [List of Completed in 1.0.28](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/21?closed=1)
 * [List of Completed in 1.0.27](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/20?closed=1)
 * [List of Completed in 1.0.26](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/19?closed=1)
