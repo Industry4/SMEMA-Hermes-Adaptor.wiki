@@ -92,9 +92,10 @@ The video details:
 * [How to set a Static IP Address](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-Static-IP-Address)
 * [How to Update MultiPlug](How-to-Update-MultiPlug)
 
-## Details
+## Fine Details
 * [Operating System Passwords](Operating-System-Passwords)
 * [Network Hostname and WiFi SSID Defaults](Network-Hostname-and-WiFi-SSID-Defaults)
+* [IP Address Defaults](IP-Address-Defaults)
 
 ## SMEMA Connections
 ![SMEMA-Warning-Web](https://github.com/Industry4/SMEMA-Hermes-Adaptor/assets/14904422/8e4b5efc-2b4f-41c2-ad62-f8b466480811)
