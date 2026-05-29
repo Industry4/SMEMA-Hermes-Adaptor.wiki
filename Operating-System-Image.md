@@ -42,7 +42,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
-| [smemahermesadaptor-1-0-9.img.gz](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/download/1.0.9/smemahermesadaptor-1-0-9.img.gz) | 1.0.9 | 19/05/26 | 737MB | 4525ea385403d9322728f56a3cd3002e5af2d4e0bdd5a0a2eb21739525a466a9 |
+| [smemahermesadaptor-1-0-9.img.gz](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/download/1.0.9/smemahermesadaptor-1-0-9.img.gz) | 1.0.9 | 19/05/26 | 737MB | a33a5afd1a8f4f9f3b55f1396b5d82dcd811fcf8df9e5bdc8a3ee2762d47edc7 |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](https://github.com/Industry4/SMEMA-Adaptor-Imager/wiki), that was created above.
 
@@ -51,7 +51,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 
 | Version                       | [1.0.4](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.5) | [1.0.6](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.6) | [1.0.7](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.7) | [1.0.8](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.8) | [1.0.9](https://github.com/Industry4/SMEMA-Hermes-Adaptor/releases/tag/1.0.9) |
 | ----------------------------- | -------- | -------- | -------- | -------- | -------- | -------- | 
-| Date                          | 25/07/22 | 30/11/22 | 10/07/23 | 19/01/24 | 10/04/25 | 19/05/26 |
+| Date                          | 25/07/22 | 30/11/22 | 10/07/23 | 19/01/24 | 10/04/25 | 29/05/26 |
 | Debian (32 Bit) No Desktop    | 11.3     | 11.5     | 11.7     | 11.8     | 11.11    |          |
 | EERPOM Bootloader             |          |          |          |          |          | 06/02/26 |
 | MultiPlug ECP                 | 2.2.80   | 2.2.81   |          |          | 2.2.82   | 2.2.82.2 |
@@ -63,7 +63,7 @@ The Latest SMEMA Hermes Adaptor Operating System is available to download below:
 | MultiPlug.Ext.Thm.Default2016 | 1.0.27   |          |          |          | 1.0.30   |          |
 | MultiPlug.Ext.SerialPort      | 1.0.1    | 1.0.3    | 1.0.4    | 1.0.6    | 1.0.7    | 1.0.10   |
 | MultiPlug.Ext.RasPi.Config    | 1.0.12   |          |          | 1.0.15   | 1.0.18   | 1.0.19   |
-| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.16   |          |          | 1.0.17.1 | 1.0.19   |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.16   |          |          | 1.0.17.1 | 1.0.20   |
 | MultiPlug.Ext.MPLib           | 1.0.8    |          | 1.0.9    |          |          |          |
 | MultiPlug.Ext.Hermes          | 1.0.8    | 1.0.14   | 1.0.19   | 1.0.22   | 1.0.26   | 1.0.30   |
 | MultiPlug.Ext.Hermes.Config   |          | 1.0.1    | 1.0.2    |          |          |          |
