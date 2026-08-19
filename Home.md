@@ -9,20 +9,7 @@ The software that runs on this Adaptor has **[it's own Wiki page](https://github
 
 This software can run on other devices including directly on other [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) speeding up IPC-Hermes-9852 upgrades. 
 * [List of **Open** Software Enhancements and Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
-* [List of Completed in 1.0.33](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/26?closed=1)
-* [List of Completed in 1.0.32](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/25?closed=1)
-* [List of Completed in 1.0.31](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/24?closed=1)
-* [List of Completed in 1.0.30](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/23?closed=1)
-* [List of Completed in 1.0.29](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/22?closed=1)
-* [List of Completed in 1.0.28](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/21?closed=1)
-* [List of Completed in 1.0.27](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/20?closed=1)
-* [List of Completed in 1.0.26](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/19?closed=1)
-* [List of Completed in 1.0.25](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/18?closed=1)
-* [List of Completed in 1.0.24](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/17?closed=1)
-* [List of Completed in 1.0.23](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/16?closed=1)
-* [List of Completed in 1.0.22](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/15?closed=1)
-* [List of Completed in 1.0.21](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/14?closed=1)
-* [List of Completed in 1.0.20](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestone/13?closed=1)
+* [List of Completed in Versions](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestones?state=closed)
 
 ## Datasheets
 * Quentin - SMT Single Lane - [Datasheet](https://www.the-hermes-standard-smema-adaptor.info/datasheets/SMEMA-Hermes-Adaptor-Mk3SL45-Datasheet.pdf)
