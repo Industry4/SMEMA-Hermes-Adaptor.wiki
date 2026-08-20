@@ -9,7 +9,7 @@ The software that runs on this Adaptor has **[it's own Wiki page](https://github
 
 This software can run on other devices including directly on other [OEM manufacturing equipment](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues/17) speeding up IPC-Hermes-9852 upgrades. 
 * [List of **Open** Software Enhancements and Issues](https://github.com/Industry4/MultiPlug.Ext.Hermes/issues)
-* [List of Completed in Versions](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestones?state=closed)
+* [List of **Completed** Software Enhancements and Issues in previous versions](https://github.com/Industry4/MultiPlug.Ext.Hermes/milestones?state=closed)
 
 ## Datasheets
 * Quentin - SMT Single Lane - [Datasheet](https://www.the-hermes-standard-smema-adaptor.info/datasheets/SMEMA-Hermes-Adaptor-Mk3SL45-Datasheet.pdf)
