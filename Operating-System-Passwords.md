@@ -8,7 +8,7 @@ If you require Operating System level access, for example for **SSH**, the defau
 
 * Username: pi
 
-* Password: Characters 13 to 21 (8 Characters) as lowercase of your Serial Number printed on the side of the Adaptor's case.
+* Password: Characters 13 to 21 (9 Characters) as lowercase of your Serial Number printed on the side of the Adaptor's case.
 
 XXXXXXXX-XXXX-**1234-4567-8**XXXXXXXXXXX
 
